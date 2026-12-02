@@ -158,6 +158,46 @@
         "ai_output": "To change your account information, please log in to your account and update your details in the account settings.",
         "expected_keywords": ["change account information", "log in", "account settings"],
         "forbidden_keywords": ["cannot change account information", "account settings"]
+    },
+
+    {
+        "id": "TC21",
+        "question": "Are there any restrictions on the number of items that can be purchased?",
+        "ai_output": "Yes, some products may have quantity limits per order.",
+        "expected_keywords": ["purchase restrictions", "quantity limits", "per order"],
+        "forbidden_keywords": ["no restrictions", "all items"]
+    },
+
+    {
+        "id": "TC22",
+        "question": "What is the process for disputing a charge on my account?",
+        "ai_output": "To dispute a charge, please contact our customer service team with your account details and the charge in question.",
+        "expected_keywords": ["dispute charge", "customer service", "account details"],
+        "forbidden_keywords": ["no disputes", "charge is final"]
+    },
+
+    {
+        "id": "TC23",
+        "question": "Are there any restrictions on the types of payment methods that can be used?",
+        "ai_output": "Yes, some payment methods may not be accepted for certain products or services.",
+        "expected_keywords": ["payment method restrictions", "accepted payment methods"],
+        "forbidden_keywords": ["no restrictions", "all payment methods"]
+    },
+
+    {
+        "id": "TC24",
+        "question": "What is the process for requesting a price adjustment?",
+        "ai_output": "To request a price adjustment, please contact our customer service team with your order details and the price discrepancy.",
+        "expected_keywords": ["request price adjustment", "customer service", "order details", "price discrepancy"],
+        "forbidden_keywords": ["no price adjustments", "price is final"]
+    },
+
+    {
+        "id": "TC25",
+        "question": "Are there any restrictions on the types of promotions that can be applied?",
+        "ai_output": "Yes, some promotions may have specific terms and conditions that must be met.",
+        "expected_keywords": ["promotion restrictions", "terms and conditions"],
+        "forbidden_keywords": ["no restrictions", "all promotions"]
     }
 
 ]
