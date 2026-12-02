@@ -5,6 +5,7 @@ import pytest
 
 TEST_CASES_FILE = Path(__file__).parent / "test_cases.json"
 
+##Load test cases from the JSON file
 def load_test_cases():
     with TEST_CASES_FILE.open ("r", encoding="utf-8") as file:
         return json.load(file)
@@ -31,6 +32,7 @@ def evaluate_output(ai_output, expected_keywords, forbidden_keywords=None):
     ids=lambda case: case["id"]
 )
 
+##test function to evaluate the AI output against expected and forbidden keywords
 def test_ai_output(case):
 
     result = evaluate_output(
