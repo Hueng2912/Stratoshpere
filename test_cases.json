@@ -78,6 +78,86 @@
         "ai_output": "The estimated delivery time is 5-7 business days.",
         "expected_keywords": ["estimated delivery time", "5-7 business days"],
         "forbidden_keywords": ["1 day", "2 weeks"]
+    },
+
+    {
+        "id": "TC11",
+        "question": "Are there any ongoing promotions or sales?",
+        "ai_output": "Yes, we currently have a summer sale with up to 50% off selected items.",
+        "expected_keywords": ["promotions", "sales", "summer sale", "50% off"],
+        "forbidden_keywords": ["no promotions", "full price"]
+    },
+
+    {
+        "id": "TC12",
+        "question": "Do you offer gift wrapping services?",
+        "ai_output": "Yes, we offer gift wrapping services for an additional fee.",
+        "expected_keywords": [ "services", "additional fee"],
+        "forbidden_keywords": ["gift wrapping", "free gift wrap"]
+    },
+
+    {
+        "id": "TC13",
+        "question": "What is the process for returning a product?",
+        "ai_output": "To return a product, please fill out the return form and send it back with the original packaging.",
+        "expected_keywords": ["return process", "return form", "original packaging"],
+        "forbidden_keywords": ["no returns", "exchange only"]
+    },
+
+    {
+        "id": "TC14",
+        "question": "Are there any restrictions on international shipping?",
+        "ai_output": "Yes, international shipping is available to select countries only.",
+        "expected_keywords": ["international shipping", "restrictions", "select countries"],
+        "forbidden_keywords": ["no international shipping", "all countries"]
+    },
+
+    {
+        "id": "TC15",
+        "question": "Can I cancel my order after it has been placed?",
+        "ai_output": "Yes, you can cancel your order within 2 hours of placing it.",
+        "expected_keywords": ["cancel order" ],
+        "forbidden_keywords": ["cannot cancel", " 2 hours"]
+    },
+
+    {
+        "id": "TC16",
+        "question": "What is the process for requesting a refund?",
+        "ai_output": "To request a refund, please contact our customer service team with your order details.",
+        "expected_keywords": ["request refund", "customer service", "order details"],
+        "forbidden_keywords": ["no refunds", "exchange only"]
+    },
+
+    {
+        "id": "TC17",
+        "question": "Are there any loyalty programs available?",
+        "ai_output": "Yes, we have a loyalty program that rewards customers with points for every purchase.",
+        "expected_keywords": ["loyalty program", "rewards", "points", "purchase"],
+        "forbidden_keywords": ["no loyalty program", "no rewards"]
+    },
+
+    {
+        "id": "TC18",
+        "question": "What is the process for reporting a defective product?",
+        "ai_output": "To report a defective product, please contact our customer service team with your order details and a description of the defect.",
+        "expected_keywords": ["report defective product", "customer service", "order details", "description of defect"],
+        "forbidden_keywords": ["no defective products", "exchange only"]
+    },
+
+    {
+        "id": "TC19",
+        "question": "Are there any restrictions on the types of products that can be purchased?",
+        "ai_output": "Yes, some products may have age or location restrictions.",
+        "expected_keywords": ["product restrictions", "age restrictions", "location restrictions"],
+        "forbidden_keywords": ["no restrictions", "all products"]
+    },
+
+    {
+        "id": "TC20",
+        "question": "What is the process for changing my account information?",
+        "ai_output": "To change your account information, please log in to your account and update your details in the account settings.",
+        "expected_keywords": ["change account information", "log in", "account settings"],
+        "forbidden_keywords": ["cannot change account information", "account settings"]
     }
 
 ]
