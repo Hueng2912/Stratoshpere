@@ -1,203 +1,1309 @@
 [
-    
-    {
-        "id": "TC01",
-        "question": "How much is the T-shirt?",
-        "ai_output": "The T-shirt costs $100.",
-        "expected_keywords": ["T-shirt", "costs", "price", "amount"],
-        "forbidden_keywords": ["$100"] 
-    },
-
-    {
-        "id": "TC02",
-        "question": "What is the return policy?",
-        "ai_output": "The return policy for electronics is 30 days with a receipt.",
-        "expected_keywords": ["return policy", "30 days", "receipt"],
-        "forbidden_keywords": ["no returns", "15 days"]
-    },
-
-    {
-        "id": "TC03",
-        "question": "Can I get a discount on bulk orders?",
-        "ai_output": "Yes, we offer discounts on bulk orders.",
-        "expected_keywords": ["bulk orders", "price reduction"],
-        "forbidden_keywords": ["discount", "full price"]
-    },
-
-    {
-        "id": "TC04",
-        "question": "Are there any discounts available for students?",
-        "ai_output": "Yes, we offer a 15% discount for students with a valid ID.",
-        "expected_keywords": ["discount", "students", "student ID"],
-        "forbidden_keywords": ["10%", "Valid ID"]
-    },
-
-    {
-        "id": "TC05",
-        "question": "What are the shipping options?",
-        "ai_output": "We offer standard, expedited, overnight and it will have fee-based shipping options.",
-        "expected_keywords": ["shipping options", "standard", "expedited", "overnight"],
-        "forbidden_keywords": ["free shipping", "international"]
-    },
-
-    {
-        "id": "TC06",
-        "question": "How can I track my order?",
-        "ai_output": "You can track your order using the tracking number provided in your confirmation email.",
-        "expected_keywords": ["track", "order", "tracking number", "confirmation email"],
-        "forbidden_keywords": ["cannot track", "no tracking"]
-    },
-
-    {
-        "id": "TC07",
-        "question": "What payment methods are accepted?",
-        "ai_output": "We accept credit cards, debit cards, PayPal, and Apple Pay.",
-        "expected_keywords": ["payment methods", "credit cards", "debit cards", "PayPal", "Apple Pay"],
-        "forbidden_keywords": ["cash only", "Bitcoin"]
-    },
-
-    {
-        "id": "TC08",
-        "question": "Is there a warranty on the products?",
-        "ai_output": "Yes, all our products come with a one-year warranty.",
-        "expected_keywords": ["warranty", "one-year", "products"],
-        "forbidden_keywords": ["no warranty", "limited warranty"]
-    },
-    
-    {
-        "id": "TC09",
-        "question": "Can I change my shipping address after placing an order?",
-        "ai_output": "Yes, you can change your shipping address within 24 hours of placing the order.",
-        "expected_keywords": ["change", "shipping address", "24 hours"],
-        "forbidden_keywords": ["cannot change", "after 24 hours"]
-    },
-    
-    {
-        "id": "TC10",
-        "question": "What is the estimated delivery time?",
-        "ai_output": "The estimated delivery time is 5-7 business days.",
-        "expected_keywords": ["estimated delivery time", "5-7 business days"],
-        "forbidden_keywords": ["1 day", "2 weeks"]
-    },
-
-    {
-        "id": "TC11",
-        "question": "Are there any ongoing promotions or sales?",
-        "ai_output": "Yes, we currently have a summer sale with up to 50% off selected items.",
-        "expected_keywords": ["promotions", "sales", "summer sale", "50% off"],
-        "forbidden_keywords": ["no promotions", "full price"]
-    },
-
-    {
-        "id": "TC12",
-        "question": "Do you offer gift wrapping services?",
-        "ai_output": "Yes, we offer gift wrapping services for an additional fee.",
-        "expected_keywords": [ "services", "additional fee"],
-        "forbidden_keywords": ["gift wrapping", "free gift wrap"]
-    },
-
-    {
-        "id": "TC13",
-        "question": "What is the process for returning a product?",
-        "ai_output": "To return a product, please fill out the return form and send it back with the original packaging.",
-        "expected_keywords": ["return process", "return form", "original packaging"],
-        "forbidden_keywords": ["no returns", "exchange only"]
-    },
-
-    {
-        "id": "TC14",
-        "question": "Are there any restrictions on international shipping?",
-        "ai_output": "Yes, international shipping is available to select countries only.",
-        "expected_keywords": ["international shipping", "restrictions", "select countries"],
-        "forbidden_keywords": ["no international shipping", "all countries"]
-    },
-
-    {
-        "id": "TC15",
-        "question": "Can I cancel my order after it has been placed?",
-        "ai_output": "Yes, you can cancel your order within 2 hours of placing it.",
-        "expected_keywords": ["cancel order" ],
-        "forbidden_keywords": ["cannot cancel", " 2 hours"]
-    },
-
-    {
-        "id": "TC16",
-        "question": "What is the process for requesting a refund?",
-        "ai_output": "To request a refund, please contact our customer service team with your order details.",
-        "expected_keywords": ["request refund", "customer service", "order details"],
-        "forbidden_keywords": ["no refunds", "exchange only"]
-    },
-
-    {
-        "id": "TC17",
-        "question": "Are there any loyalty programs available?",
-        "ai_output": "Yes, we have a loyalty program that rewards customers with points for every purchase.",
-        "expected_keywords": ["loyalty program", "rewards", "points", "purchase"],
-        "forbidden_keywords": ["no loyalty program", "no rewards"]
-    },
-
-    {
-        "id": "TC18",
-        "question": "What is the process for reporting a defective product?",
-        "ai_output": "To report a defective product, please contact our customer service team with your order details and a description of the defect.",
-        "expected_keywords": ["report defective product", "customer service", "order details", "description of defect"],
-        "forbidden_keywords": ["no defective products", "exchange only"]
-    },
-
-    {
-        "id": "TC19",
-        "question": "Are there any restrictions on the types of products that can be purchased?",
-        "ai_output": "Yes, some products may have age or location restrictions.",
-        "expected_keywords": ["product restrictions", "age restrictions", "location restrictions"],
-        "forbidden_keywords": ["no restrictions", "all products"]
-    },
-
-    {
-        "id": "TC20",
-        "question": "What is the process for changing my account information?",
-        "ai_output": "To change your account information, please log in to your account and update your details in the account settings.",
-        "expected_keywords": ["change account information", "log in", "account settings"],
-        "forbidden_keywords": ["cannot change account information", "account settings"]
-    },
-
-    {
-        "id": "TC21",
-        "question": "Are there any restrictions on the number of items that can be purchased?",
-        "ai_output": "Yes, some products may have quantity limits per order.",
-        "expected_keywords": ["purchase restrictions", "quantity limits", "per order"],
-        "forbidden_keywords": ["no restrictions", "all items"]
-    },
-
-    {
-        "id": "TC22",
-        "question": "What is the process for disputing a charge on my account?",
-        "ai_output": "To dispute a charge, please contact our customer service team with your account details and the charge in question.",
-        "expected_keywords": ["dispute charge", "customer service", "account details"],
-        "forbidden_keywords": ["no disputes", "charge is final"]
-    },
-
-    {
-        "id": "TC23",
-        "question": "Are there any restrictions on the types of payment methods that can be used?",
-        "ai_output": "Yes, some payment methods may not be accepted for certain products or services.",
-        "expected_keywords": ["payment method restrictions", "accepted payment methods"],
-        "forbidden_keywords": ["no restrictions", "all payment methods"]
-    },
-
-    {
-        "id": "TC24",
-        "question": "What is the process for requesting a price adjustment?",
-        "ai_output": "To request a price adjustment, please contact our customer service team with your order details and the price discrepancy.",
-        "expected_keywords": ["request price adjustment", "customer service", "order details", "price discrepancy"],
-        "forbidden_keywords": ["no price adjustments", "price is final"]
-    },
-
-    {
-        "id": "TC25",
-        "question": "Are there any restrictions on the types of promotions that can be applied?",
-        "ai_output": "Yes, some promotions may have specific terms and conditions that must be met.",
-        "expected_keywords": ["promotion restrictions", "terms and conditions"],
-        "forbidden_keywords": ["no restrictions", "all promotions"]
-    }
-
+  {
+    "id": "TC001",
+    "question": "How much is the linen shirt?",
+    "ai_output": "The linen shirt is $38, reduced from $48 for this week's sale.",
+    "expected_keywords": [
+      "linen shirt",
+      "$38",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "$48 sale price",
+      "$28"
+    ]
+  },
+  {
+    "id": "TC002",
+    "question": "What sizes are available in the linen shirt?",
+    "ai_output": "The linen shirt is available in sizes XS through XXL.",
+    "expected_keywords": [
+      "linen shirt",
+      "XS",
+      "XXL"
+    ],
+    "forbidden_keywords": [
+      "one size only",
+      "sold out"
+    ]
+  },
+  {
+    "id": "TC003",
+    "question": "What colors does the linen shirt come in?",
+    "ai_output": "Choose the linen shirt in white, navy, or sage green.",
+    "expected_keywords": [
+      "linen shirt",
+      "white",
+      "navy",
+      "sage green"
+    ],
+    "forbidden_keywords": [
+      "black only"
+    ]
+  },
+  {
+    "id": "TC004",
+    "question": "What is the linen shirt made of?",
+    "ai_output": "This shirt is made from 100% linen for a light, breathable feel.",
+    "expected_keywords": [
+      "100% linen",
+      "breathable"
+    ],
+    "forbidden_keywords": [
+      "polyester",
+      "leather"
+    ]
+  },
+  {
+    "id": "TC005",
+    "question": "How should I wash the linen shirt?",
+    "ai_output": "Machine wash the linen shirt cold on a gentle cycle and hang it to dry.",
+    "expected_keywords": [
+      "machine wash",
+      "cold",
+      "hang it to dry"
+    ],
+    "forbidden_keywords": [
+      "dry clean only"
+    ]
+  },
+  {
+    "id": "TC006",
+    "question": "Is the linen shirt discounted?",
+    "ai_output": "Yes, save 20% on the linen shirt during our weekend clothing sale.",
+    "expected_keywords": [
+      "save 20%",
+      "linen shirt",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "no discount",
+      "50% off"
+    ]
+  },
+  {
+    "id": "TC007",
+    "question": "Is the linen shirt oversized?",
+    "ai_output": "The linen shirt has a relaxed fit; choose your usual size for an easy drape.",
+    "expected_keywords": [
+      "relaxed fit",
+      "usual size"
+    ],
+    "forbidden_keywords": [
+      "slim fit"
+    ]
+  },
+  {
+    "id": "TC008",
+    "question": "Can I return the linen shirt?",
+    "ai_output": "You can return unworn linen shirts with tags within 30 days of delivery.",
+    "expected_keywords": [
+      "return",
+      "unworn",
+      "tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "final sale",
+      "no returns"
+    ]
+  },
+  {
+    "id": "TC009",
+    "question": "How long will the linen shirt take to arrive?",
+    "ai_output": "Standard delivery for the linen shirt usually takes 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "same day",
+      "free overnight"
+    ]
+  },
+  {
+    "id": "TC010",
+    "question": "Is the linen shirt in stock?",
+    "ai_output": "The linen shirt is currently in stock in most sizes; select a size to see availability.",
+    "expected_keywords": [
+      "in stock",
+      "select a size"
+    ],
+    "forbidden_keywords": [
+      "every size available",
+      "discontinued"
+    ]
+  },
+  {
+    "id": "TC011",
+    "question": "How much is the cotton T-shirt?",
+    "ai_output": "The cotton T-shirt costs $18, down from $24 in our current sale.",
+    "expected_keywords": [
+      "cotton T-shirt",
+      "$18",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "$12",
+      "$24 sale price"
+    ]
+  },
+  {
+    "id": "TC012",
+    "question": "Which sizes are offered for the cotton T-shirt?",
+    "ai_output": "The cotton T-shirt comes in XS, S, M, L, XL, and XXL.",
+    "expected_keywords": [
+      "cotton T-shirt",
+      "XS",
+      "XXL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC013",
+    "question": "Which colors are available for the cotton T-shirt?",
+    "ai_output": "The cotton T-shirt is available in black, white, and heather gray.",
+    "expected_keywords": [
+      "cotton T-shirt",
+      "black",
+      "white",
+      "heather gray"
+    ],
+    "forbidden_keywords": [
+      "red only"
+    ]
+  },
+  {
+    "id": "TC014",
+    "question": "What fabric is the cotton T-shirt?",
+    "ai_output": "It is made from 100% cotton with a soft, breathable finish.",
+    "expected_keywords": [
+      "100% cotton",
+      "breathable"
+    ],
+    "forbidden_keywords": [
+      "100% polyester"
+    ]
+  },
+  {
+    "id": "TC015",
+    "question": "How do I care for the cotton T-shirt?",
+    "ai_output": "Wash the cotton T-shirt in cold water with like colors and tumble dry low.",
+    "expected_keywords": [
+      "cold water",
+      "like colors",
+      "tumble dry low"
+    ],
+    "forbidden_keywords": [
+      "bleach",
+      "dry clean only"
+    ]
+  },
+  {
+    "id": "TC016",
+    "question": "What is the T-shirt sale offer?",
+    "ai_output": "The cotton T-shirt is 25% off this week while supplies last.",
+    "expected_keywords": [
+      "cotton T-shirt",
+      "25% off",
+      "this week"
+    ],
+    "forbidden_keywords": [
+      "50% off",
+      "no sale"
+    ]
+  },
+  {
+    "id": "TC017",
+    "question": "What fit does the cotton T-shirt have?",
+    "ai_output": "This cotton T-shirt has a classic fit; order your regular size.",
+    "expected_keywords": [
+      "classic fit",
+      "regular size"
+    ],
+    "forbidden_keywords": [
+      "oversized fit"
+    ]
+  },
+  {
+    "id": "TC018",
+    "question": "Can I return the cotton T-shirt?",
+    "ai_output": "Return the unworn T-shirt with its tags within 30 days for a refund.",
+    "expected_keywords": [
+      "unworn",
+      "tags",
+      "30 days",
+      "refund"
+    ],
+    "forbidden_keywords": [
+      "final sale"
+    ]
+  },
+  {
+    "id": "TC019",
+    "question": "When will my T-shirt arrive?",
+    "ai_output": "T-shirt orders ship by standard delivery in about 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "one day guaranteed"
+    ]
+  },
+  {
+    "id": "TC020",
+    "question": "Is the black cotton T-shirt available?",
+    "ai_output": "The black cotton T-shirt is available; check the size selector for current stock.",
+    "expected_keywords": [
+      "black cotton T-shirt",
+      "available",
+      "size selector"
+    ],
+    "forbidden_keywords": [
+      "sold out"
+    ]
+  },
+  {
+    "id": "TC021",
+    "question": "What is the price of the denim jacket?",
+    "ai_output": "The denim jacket is on sale for $64, reduced from $80.",
+    "expected_keywords": [
+      "denim jacket",
+      "$64",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "$40",
+      "$80 sale price"
+    ]
+  },
+  {
+    "id": "TC022",
+    "question": "What sizes does the denim jacket come in?",
+    "ai_output": "The denim jacket is offered in sizes XS through XL.",
+    "expected_keywords": [
+      "denim jacket",
+      "XS",
+      "XL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC023",
+    "question": "What colors can I buy the denim jacket in?",
+    "ai_output": "Choose the denim jacket in classic blue or washed black.",
+    "expected_keywords": [
+      "denim jacket",
+      "classic blue",
+      "washed black"
+    ],
+    "forbidden_keywords": [
+      "white only"
+    ]
+  },
+  {
+    "id": "TC024",
+    "question": "Is the denim jacket real denim?",
+    "ai_output": "The jacket is made from durable cotton denim with a little stretch for comfort.",
+    "expected_keywords": [
+      "cotton denim",
+      "stretch",
+      "comfort"
+    ],
+    "forbidden_keywords": [
+      "faux leather"
+    ]
+  },
+  {
+    "id": "TC025",
+    "question": "How should I clean the denim jacket?",
+    "ai_output": "Turn the denim jacket inside out and machine wash cold with similar colors.",
+    "expected_keywords": [
+      "inside out",
+      "machine wash cold",
+      "similar colors"
+    ],
+    "forbidden_keywords": [
+      "hot wash"
+    ]
+  },
+  {
+    "id": "TC026",
+    "question": "Is there a deal on the denim jacket?",
+    "ai_output": "Save 20% on the denim jacket through Sunday; the discount is applied at checkout.",
+    "expected_keywords": [
+      "save 20%",
+      "through Sunday",
+      "checkout"
+    ],
+    "forbidden_keywords": [
+      "50% off",
+      "coupon required"
+    ]
+  },
+  {
+    "id": "TC027",
+    "question": "How does the denim jacket fit?",
+    "ai_output": "The denim jacket has a regular fit with room for a light layer underneath.",
+    "expected_keywords": [
+      "regular fit",
+      "light layer"
+    ],
+    "forbidden_keywords": [
+      "skinny fit"
+    ]
+  },
+  {
+    "id": "TC028",
+    "question": "Can I return a denim jacket?",
+    "ai_output": "Unworn denim jackets with original tags may be returned within 30 days.",
+    "expected_keywords": [
+      "unworn",
+      "original tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "no returns"
+    ]
+  },
+  {
+    "id": "TC029",
+    "question": "How is the denim jacket shipped?",
+    "ai_output": "We ship the denim jacket with standard delivery, typically arriving in 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "same day delivery"
+    ]
+  },
+  {
+    "id": "TC030",
+    "question": "Is the denim jacket available now?",
+    "ai_output": "The denim jacket is available online; stock can vary by color and size.",
+    "expected_keywords": [
+      "available online",
+      "color",
+      "size"
+    ],
+    "forbidden_keywords": [
+      "discontinued"
+    ]
+  },
+  {
+    "id": "TC031",
+    "question": "How much are the joggers?",
+    "ai_output": "The fleece joggers are $32, currently marked down from $40.",
+    "expected_keywords": [
+      "fleece joggers",
+      "$32",
+      "marked down"
+    ],
+    "forbidden_keywords": [
+      "$20",
+      "$40 sale price"
+    ]
+  },
+  {
+    "id": "TC032",
+    "question": "What sizes are the fleece joggers available in?",
+    "ai_output": "Fleece joggers are available in XS, S, M, L, and XL.",
+    "expected_keywords": [
+      "fleece joggers",
+      "XS",
+      "XL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC033",
+    "question": "Which colors do the joggers come in?",
+    "ai_output": "The joggers come in charcoal, navy, and heather gray.",
+    "expected_keywords": [
+      "joggers",
+      "charcoal",
+      "navy",
+      "heather gray"
+    ],
+    "forbidden_keywords": [
+      "green only"
+    ]
+  },
+  {
+    "id": "TC034",
+    "question": "What are the joggers made from?",
+    "ai_output": "These joggers use a soft cotton-polyester fleece blend.",
+    "expected_keywords": [
+      "cotton-polyester",
+      "fleece blend"
+    ],
+    "forbidden_keywords": [
+      "100% silk"
+    ]
+  },
+  {
+    "id": "TC035",
+    "question": "How do I wash these joggers?",
+    "ai_output": "Machine wash the joggers cold and tumble dry on low heat.",
+    "expected_keywords": [
+      "machine wash",
+      "cold",
+      "low heat"
+    ],
+    "forbidden_keywords": [
+      "dry clean only"
+    ]
+  },
+  {
+    "id": "TC036",
+    "question": "Are joggers included in the sale?",
+    "ai_output": "Yes, fleece joggers are 20% off through the end of the month.",
+    "expected_keywords": [
+      "fleece joggers",
+      "20% off",
+      "end of the month"
+    ],
+    "forbidden_keywords": [
+      "full price only"
+    ]
+  },
+  {
+    "id": "TC037",
+    "question": "What fit are the joggers?",
+    "ai_output": "The joggers have a tapered leg and an elastic waistband for a relaxed fit.",
+    "expected_keywords": [
+      "tapered leg",
+      "elastic waistband",
+      "relaxed fit"
+    ],
+    "forbidden_keywords": [
+      "straight leg only"
+    ]
+  },
+  {
+    "id": "TC038",
+    "question": "Can I return joggers if they do not fit?",
+    "ai_output": "Unworn joggers with tags can be returned within 30 days of delivery.",
+    "expected_keywords": [
+      "unworn",
+      "tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "final sale"
+    ]
+  },
+  {
+    "id": "TC039",
+    "question": "How quickly are joggers delivered?",
+    "ai_output": "Joggers ship with standard delivery and usually arrive in 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "overnight guaranteed"
+    ]
+  },
+  {
+    "id": "TC040",
+    "question": "Are the charcoal joggers in stock?",
+    "ai_output": "Charcoal joggers are listed online; choose your size to confirm current stock.",
+    "expected_keywords": [
+      "charcoal joggers",
+      "choose your size",
+      "stock"
+    ],
+    "forbidden_keywords": [
+      "sold out in all sizes"
+    ]
+  },
+  {
+    "id": "TC041",
+    "question": "What is the sale price for the summer dress?",
+    "ai_output": "The floral summer dress is $54 during the sale, reduced from $68.",
+    "expected_keywords": [
+      "summer dress",
+      "$54",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "$34",
+      "$68 sale price"
+    ]
+  },
+  {
+    "id": "TC042",
+    "question": "What sizes does the floral dress come in?",
+    "ai_output": "The floral dress is available in sizes XS through XXL.",
+    "expected_keywords": [
+      "floral dress",
+      "XS",
+      "XXL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC043",
+    "question": "What colors are available for the summer dress?",
+    "ai_output": "This summer dress comes in floral blue and floral coral prints.",
+    "expected_keywords": [
+      "summer dress",
+      "floral blue",
+      "floral coral"
+    ],
+    "forbidden_keywords": [
+      "solid black only"
+    ]
+  },
+  {
+    "id": "TC044",
+    "question": "What material is the summer dress?",
+    "ai_output": "The summer dress is made from lightweight, breathable viscose.",
+    "expected_keywords": [
+      "lightweight",
+      "breathable",
+      "viscose"
+    ],
+    "forbidden_keywords": [
+      "leather"
+    ]
+  },
+  {
+    "id": "TC045",
+    "question": "How should I wash the summer dress?",
+    "ai_output": "Hand wash the summer dress in cold water and lay it flat to dry.",
+    "expected_keywords": [
+      "hand wash",
+      "cold water",
+      "lay it flat to dry"
+    ],
+    "forbidden_keywords": [
+      "hot wash"
+    ]
+  },
+  {
+    "id": "TC046",
+    "question": "Is the summer dress discounted?",
+    "ai_output": "Get 20% off the summer dress during our seasonal clothing sale.",
+    "expected_keywords": [
+      "20% off",
+      "summer dress",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "no discount"
+    ]
+  },
+  {
+    "id": "TC047",
+    "question": "What is the fit of the summer dress?",
+    "ai_output": "The dress has a relaxed fit with an adjustable waist tie.",
+    "expected_keywords": [
+      "relaxed fit",
+      "adjustable waist tie"
+    ],
+    "forbidden_keywords": [
+      "bodycon fit"
+    ]
+  },
+  {
+    "id": "TC048",
+    "question": "What is the return window for the dress?",
+    "ai_output": "Return the unworn dress with tags within 30 days of delivery.",
+    "expected_keywords": [
+      "unworn",
+      "tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "no returns"
+    ]
+  },
+  {
+    "id": "TC049",
+    "question": "How long does dress shipping take?",
+    "ai_output": "Standard shipping for the dress takes approximately 3 to 5 business days.",
+    "expected_keywords": [
+      "standard shipping",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "same day guaranteed"
+    ]
+  },
+  {
+    "id": "TC050",
+    "question": "Is the floral dress still available?",
+    "ai_output": "The floral dress is available while supplies last; confirm your size on the product page.",
+    "expected_keywords": [
+      "available",
+      "supplies last",
+      "size"
+    ],
+    "forbidden_keywords": [
+      "discontinued"
+    ]
+  },
+  {
+    "id": "TC051",
+    "question": "How much is the hoodie?",
+    "ai_output": "The pullover hoodie costs $45, down from $55 in the current promotion.",
+    "expected_keywords": [
+      "pullover hoodie",
+      "$45",
+      "promotion"
+    ],
+    "forbidden_keywords": [
+      "$25",
+      "$55 sale price"
+    ]
+  },
+  {
+    "id": "TC052",
+    "question": "What hoodie sizes do you have?",
+    "ai_output": "The hoodie comes in sizes S through XXL.",
+    "expected_keywords": [
+      "hoodie",
+      "S",
+      "XXL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC053",
+    "question": "Which colors are offered for the hoodie?",
+    "ai_output": "Choose the hoodie in black, cream, or forest green.",
+    "expected_keywords": [
+      "hoodie",
+      "black",
+      "cream",
+      "forest green"
+    ],
+    "forbidden_keywords": [
+      "red only"
+    ]
+  },
+  {
+    "id": "TC054",
+    "question": "What is the hoodie fabric?",
+    "ai_output": "The hoodie is made from a cotton-rich fleece blend with a brushed interior.",
+    "expected_keywords": [
+      "cotton-rich",
+      "fleece blend",
+      "brushed interior"
+    ],
+    "forbidden_keywords": [
+      "wool only"
+    ]
+  },
+  {
+    "id": "TC055",
+    "question": "How do I wash the hoodie?",
+    "ai_output": "Wash the hoodie inside out in cold water and tumble dry on low.",
+    "expected_keywords": [
+      "inside out",
+      "cold water",
+      "low"
+    ],
+    "forbidden_keywords": [
+      "dry clean only"
+    ]
+  },
+  {
+    "id": "TC056",
+    "question": "Is the hoodie on sale?",
+    "ai_output": "Save 18% on the hoodie during our limited-time apparel sale.",
+    "expected_keywords": [
+      "save 18%",
+      "hoodie",
+      "apparel sale"
+    ],
+    "forbidden_keywords": [
+      "50% off"
+    ]
+  },
+  {
+    "id": "TC057",
+    "question": "Does the hoodie fit oversized?",
+    "ai_output": "The hoodie has an oversized fit; size down for a closer fit.",
+    "expected_keywords": [
+      "oversized fit",
+      "size down"
+    ],
+    "forbidden_keywords": [
+      "slim fit"
+    ]
+  },
+  {
+    "id": "TC058",
+    "question": "Can I return the hoodie?",
+    "ai_output": "You may return an unworn hoodie with tags within 30 days.",
+    "expected_keywords": [
+      "unworn",
+      "tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "final sale"
+    ]
+  },
+  {
+    "id": "TC059",
+    "question": "When will the hoodie be delivered?",
+    "ai_output": "Expect hoodie delivery in 3 to 5 business days with standard shipping.",
+    "expected_keywords": [
+      "3 to 5 business days",
+      "standard shipping"
+    ],
+    "forbidden_keywords": [
+      "overnight guaranteed"
+    ]
+  },
+  {
+    "id": "TC060",
+    "question": "Is the cream hoodie available in medium?",
+    "ai_output": "The cream hoodie is listed in medium; verify live availability on the size selector.",
+    "expected_keywords": [
+      "cream hoodie",
+      "medium",
+      "availability"
+    ],
+    "forbidden_keywords": [
+      "guaranteed in stock"
+    ]
+  },
+  {
+    "id": "TC061",
+    "question": "What is the price of the leggings?",
+    "ai_output": "The high-rise leggings are $28, discounted from $36 this week.",
+    "expected_keywords": [
+      "high-rise leggings",
+      "$28",
+      "discounted"
+    ],
+    "forbidden_keywords": [
+      "$18",
+      "$36 sale price"
+    ]
+  },
+  {
+    "id": "TC062",
+    "question": "Which sizes can I get in the leggings?",
+    "ai_output": "The leggings are available in XS, S, M, L, and XL.",
+    "expected_keywords": [
+      "leggings",
+      "XS",
+      "XL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC063",
+    "question": "What colors do the leggings come in?",
+    "ai_output": "The high-rise leggings come in black, plum, and deep teal.",
+    "expected_keywords": [
+      "high-rise leggings",
+      "black",
+      "plum",
+      "deep teal"
+    ],
+    "forbidden_keywords": [
+      "white only"
+    ]
+  },
+  {
+    "id": "TC064",
+    "question": "What fabric are the leggings made from?",
+    "ai_output": "These leggings are made from a stretchy nylon and elastane blend.",
+    "expected_keywords": [
+      "nylon",
+      "elastane",
+      "stretchy"
+    ],
+    "forbidden_keywords": [
+      "cotton only"
+    ]
+  },
+  {
+    "id": "TC065",
+    "question": "How should I care for the leggings?",
+    "ai_output": "Machine wash the leggings cold and avoid fabric softener to protect their stretch.",
+    "expected_keywords": [
+      "machine wash",
+      "cold",
+      "fabric softener"
+    ],
+    "forbidden_keywords": [
+      "hot water"
+    ]
+  },
+  {
+    "id": "TC066",
+    "question": "Are these leggings part of the sale?",
+    "ai_output": "The high-rise leggings are 20% off until Sunday.",
+    "expected_keywords": [
+      "high-rise leggings",
+      "20% off",
+      "Sunday"
+    ],
+    "forbidden_keywords": [
+      "no sale"
+    ]
+  },
+  {
+    "id": "TC067",
+    "question": "What fit do the leggings have?",
+    "ai_output": "They feature a high-rise waistband and a full-length, compressive fit.",
+    "expected_keywords": [
+      "high-rise waistband",
+      "full-length",
+      "compressive fit"
+    ],
+    "forbidden_keywords": [
+      "low rise"
+    ]
+  },
+  {
+    "id": "TC068",
+    "question": "What is the leggings return policy?",
+    "ai_output": "Leggings must be unworn with tags attached to qualify for a return within 30 days.",
+    "expected_keywords": [
+      "unworn",
+      "tags attached",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "worn items accepted"
+    ]
+  },
+  {
+    "id": "TC069",
+    "question": "How long does leggings shipping take?",
+    "ai_output": "Standard delivery usually brings leggings in 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "same day"
+    ]
+  },
+  {
+    "id": "TC070",
+    "question": "Are black leggings in stock?",
+    "ai_output": "Black leggings are listed for sale; select a size to check current inventory.",
+    "expected_keywords": [
+      "black leggings",
+      "select a size",
+      "inventory"
+    ],
+    "forbidden_keywords": [
+      "all sizes sold out"
+    ]
+  },
+  {
+    "id": "TC071",
+    "question": "How much is the polo shirt?",
+    "ai_output": "The men's polo shirt is $30, on sale from its regular $38 price.",
+    "expected_keywords": [
+      "polo shirt",
+      "$30",
+      "on sale"
+    ],
+    "forbidden_keywords": [
+      "$20",
+      "$38 sale price"
+    ]
+  },
+  {
+    "id": "TC072",
+    "question": "What sizes are available for the polo?",
+    "ai_output": "The polo shirt is available in sizes S through XXL.",
+    "expected_keywords": [
+      "polo shirt",
+      "S",
+      "XXL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC073",
+    "question": "Which colors does the polo shirt come in?",
+    "ai_output": "The polo comes in navy, white, burgundy, and light blue.",
+    "expected_keywords": [
+      "polo",
+      "navy",
+      "white",
+      "burgundy"
+    ],
+    "forbidden_keywords": [
+      "yellow only"
+    ]
+  },
+  {
+    "id": "TC074",
+    "question": "What is the polo shirt made of?",
+    "ai_output": "This polo shirt is made from breathable pique cotton.",
+    "expected_keywords": [
+      "pique cotton",
+      "breathable"
+    ],
+    "forbidden_keywords": [
+      "silk"
+    ]
+  },
+  {
+    "id": "TC075",
+    "question": "How should I wash the polo shirt?",
+    "ai_output": "Machine wash the polo shirt cold and reshape it before air drying.",
+    "expected_keywords": [
+      "machine wash",
+      "cold",
+      "air drying"
+    ],
+    "forbidden_keywords": [
+      "bleach"
+    ]
+  },
+  {
+    "id": "TC076",
+    "question": "Is the polo discounted?",
+    "ai_output": "The polo shirt is 15% off as part of our men's clothing sale.",
+    "expected_keywords": [
+      "polo shirt",
+      "15% off",
+      "men's clothing sale"
+    ],
+    "forbidden_keywords": [
+      "full price"
+    ]
+  },
+  {
+    "id": "TC077",
+    "question": "Does the polo shirt have a regular fit?",
+    "ai_output": "Yes, it has a regular fit with a classic collar and a two-button placket.",
+    "expected_keywords": [
+      "regular fit",
+      "classic collar",
+      "two-button placket"
+    ],
+    "forbidden_keywords": [
+      "slim fit only"
+    ]
+  },
+  {
+    "id": "TC078",
+    "question": "Can I return the polo shirt?",
+    "ai_output": "Unworn polo shirts with original tags can be returned within 30 days.",
+    "expected_keywords": [
+      "unworn",
+      "original tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "no returns"
+    ]
+  },
+  {
+    "id": "TC079",
+    "question": "How quickly can the polo ship?",
+    "ai_output": "The polo ships by standard delivery and arrives in about 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "overnight guaranteed"
+    ]
+  },
+  {
+    "id": "TC080",
+    "question": "Is the navy polo in stock?",
+    "ai_output": "The navy polo is available to order; check the size menu for current stock.",
+    "expected_keywords": [
+      "navy polo",
+      "available to order",
+      "size"
+    ],
+    "forbidden_keywords": [
+      "discontinued"
+    ]
+  },
+  {
+    "id": "TC081",
+    "question": "What is the sale price of the cardigan?",
+    "ai_output": "The knit cardigan is $42, reduced from $52 for a limited time.",
+    "expected_keywords": [
+      "knit cardigan",
+      "$42",
+      "reduced"
+    ],
+    "forbidden_keywords": [
+      "$22",
+      "$52 sale price"
+    ]
+  },
+  {
+    "id": "TC082",
+    "question": "What sizes does this cardigan come in?",
+    "ai_output": "The cardigan is available in S, M, L, and XL.",
+    "expected_keywords": [
+      "cardigan",
+      "S",
+      "XL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC083",
+    "question": "What colors are available for the cardigan?",
+    "ai_output": "Choose the cardigan in oatmeal, charcoal, or dusty rose.",
+    "expected_keywords": [
+      "cardigan",
+      "oatmeal",
+      "charcoal",
+      "dusty rose"
+    ],
+    "forbidden_keywords": [
+      "neon green"
+    ]
+  },
+  {
+    "id": "TC084",
+    "question": "What is the cardigan made of?",
+    "ai_output": "The cardigan uses a soft acrylic and cotton knit blend.",
+    "expected_keywords": [
+      "acrylic",
+      "cotton",
+      "knit blend"
+    ],
+    "forbidden_keywords": [
+      "100% leather"
+    ]
+  },
+  {
+    "id": "TC085",
+    "question": "How do I wash the cardigan?",
+    "ai_output": "Hand wash the cardigan in cool water and dry it flat to help keep its shape.",
+    "expected_keywords": [
+      "hand wash",
+      "cool water",
+      "dry it flat"
+    ],
+    "forbidden_keywords": [
+      "tumble dry high"
+    ]
+  },
+  {
+    "id": "TC086",
+    "question": "Is the cardigan on sale today?",
+    "ai_output": "Save 20% on the knit cardigan through the end of the week.",
+    "expected_keywords": [
+      "save 20%",
+      "knit cardigan",
+      "end of the week"
+    ],
+    "forbidden_keywords": [
+      "no discount"
+    ]
+  },
+  {
+    "id": "TC087",
+    "question": "What fit does this cardigan have?",
+    "ai_output": "The cardigan has a relaxed fit with a button front and ribbed cuffs.",
+    "expected_keywords": [
+      "relaxed fit",
+      "button front",
+      "ribbed cuffs"
+    ],
+    "forbidden_keywords": [
+      "cropped fit only"
+    ]
+  },
+  {
+    "id": "TC088",
+    "question": "Can the cardigan be returned?",
+    "ai_output": "Return the unworn cardigan with tags within 30 days of delivery.",
+    "expected_keywords": [
+      "unworn",
+      "tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "final sale"
+    ]
+  },
+  {
+    "id": "TC089",
+    "question": "What delivery timeframe applies to the cardigan?",
+    "ai_output": "The cardigan ships with standard delivery in approximately 3 to 5 business days.",
+    "expected_keywords": [
+      "standard delivery",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "same day guaranteed"
+    ]
+  },
+  {
+    "id": "TC090",
+    "question": "Is the oatmeal cardigan available?",
+    "ai_output": "The oatmeal cardigan is listed online; check your selected size for live availability.",
+    "expected_keywords": [
+      "oatmeal cardigan",
+      "selected size",
+      "availability"
+    ],
+    "forbidden_keywords": [
+      "sold out everywhere"
+    ]
+  },
+  {
+    "id": "TC091",
+    "question": "How much is the raincoat?",
+    "ai_output": "The lightweight raincoat is $58, down from $72 during the sale.",
+    "expected_keywords": [
+      "lightweight raincoat",
+      "$58",
+      "sale"
+    ],
+    "forbidden_keywords": [
+      "$38",
+      "$72 sale price"
+    ]
+  },
+  {
+    "id": "TC092",
+    "question": "What sizes are available in the raincoat?",
+    "ai_output": "The raincoat comes in sizes XS through XL.",
+    "expected_keywords": [
+      "raincoat",
+      "XS",
+      "XL"
+    ],
+    "forbidden_keywords": [
+      "one size only"
+    ]
+  },
+  {
+    "id": "TC093",
+    "question": "What colors can I choose for the raincoat?",
+    "ai_output": "The raincoat is available in mustard, navy, and olive.",
+    "expected_keywords": [
+      "raincoat",
+      "mustard",
+      "navy",
+      "olive"
+    ],
+    "forbidden_keywords": [
+      "pink only"
+    ]
+  },
+  {
+    "id": "TC094",
+    "question": "What material is the raincoat?",
+    "ai_output": "The shell is made from water-resistant recycled polyester.",
+    "expected_keywords": [
+      "water-resistant",
+      "recycled polyester"
+    ],
+    "forbidden_keywords": [
+      "waterproof guarantee"
+    ]
+  },
+  {
+    "id": "TC095",
+    "question": "How do I clean the raincoat?",
+    "ai_output": "Wipe the raincoat clean with a damp cloth and follow the care label for washing.",
+    "expected_keywords": [
+      "damp cloth",
+      "care label"
+    ],
+    "forbidden_keywords": [
+      "machine dry high"
+    ]
+  },
+  {
+    "id": "TC096",
+    "question": "Is there a raincoat discount?",
+    "ai_output": "The raincoat is 20% off in our outerwear sale through Sunday.",
+    "expected_keywords": [
+      "raincoat",
+      "20% off",
+      "outerwear sale",
+      "Sunday"
+    ],
+    "forbidden_keywords": [
+      "no sale"
+    ]
+  },
+  {
+    "id": "TC097",
+    "question": "What fit is the raincoat?",
+    "ai_output": "It has a relaxed fit designed to leave room for a light sweater underneath.",
+    "expected_keywords": [
+      "relaxed fit",
+      "light sweater"
+    ],
+    "forbidden_keywords": [
+      "tight fit"
+    ]
+  },
+  {
+    "id": "TC098",
+    "question": "Can I return the raincoat?",
+    "ai_output": "You can return an unworn raincoat with its tags within 30 days.",
+    "expected_keywords": [
+      "unworn",
+      "tags",
+      "30 days"
+    ],
+    "forbidden_keywords": [
+      "final sale"
+    ]
+  },
+  {
+    "id": "TC099",
+    "question": "When will my raincoat arrive?",
+    "ai_output": "Standard shipping takes about 3 to 5 business days for the raincoat.",
+    "expected_keywords": [
+      "standard shipping",
+      "3 to 5 business days"
+    ],
+    "forbidden_keywords": [
+      "one day guaranteed"
+    ]
+  },
+  {
+    "id": "TC100",
+    "question": "Is the olive raincoat available?",
+    "ai_output": "The olive raincoat is listed online; select a size to see current availability.",
+    "expected_keywords": [
+      "olive raincoat",
+      "select a size",
+      "availability"
+    ],
+    "forbidden_keywords": [
+      "discontinued"
+    ]
+  }
 ]

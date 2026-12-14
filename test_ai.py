@@ -1,46 +1,72 @@
-import json 
+"""Keyword-based checks for generated clothing sale answers."""
+
+import json
 from pathlib import Path
+
 import pytest
 
 
 TEST_CASES_FILE = Path(__file__).parent / "test_cases.json"
 
-##Load test cases from the JSON file
+
 def load_test_cases():
-    with TEST_CASES_FILE.open ("r", encoding="utf-8") as file:
-        return json.load(file)
+    """Load and validate the clothing sale scenarios."""
+    with TEST_CASES_FILE.open(encoding="utf-8") as file:
+        cases = json.load(file)
+
+    if not isinstance(cases, list):
+        raise ValueError("test_cases.json must contain a list")
+
+    for case in cases:
+        for field in ("id", "question", "ai_output", "expected_keywords"):
+            if field not in case:
+                raise ValueError(f"Test case is missing required field: {field}")
+        if not isinstance(case["expected_keywords"], list) or not case["expected_keywords"]:
+            raise ValueError(f"{case['id']} must have at least one expected keyword")
+        if not isinstance(case.get("forbidden_keywords", []), list):
+            raise ValueError(f"{case['id']} forbidden_keywords must be a list")
+    return cases
+
 
 def evaluate_output(ai_output, expected_keywords, forbidden_keywords=None):
-    if forbidden_keywords is None:
-        forbidden_keywords = []
-
+    """Return Correct only when all required terms appear and no forbidden term does."""
     if not isinstance(ai_output, str) or not ai_output.strip():
         return "Wrong"
 
-    ai_output = ai_output.casefold()
+    output = ai_output.casefold()
+    expected_keywords = expected_keywords or []
+    forbidden_keywords = forbidden_keywords or []
 
-    #check forbidden keywords 
-    for keyword in forbidden_keywords:
+    if any(not isinstance(term, str) or not term.strip() for term in expected_keywords):
+        return "Wrong"
+    if any(not isinstance(term, str) or not term.strip() for term in forbidden_keywords):
+        return "Wrong"
 
-         if keyword.casefold() in ai_output:
-            return "Wrong"
+    if not all(term.casefold() in output for term in expected_keywords):
+        return "Wrong"
+    if any(term.casefold() in output for term in forbidden_keywords):
+        return "Wrong"
     return "Correct"
 
-@pytest.mark.parametrize(
-    "case",
-    load_test_cases(),
-    ids=lambda case: case["id"]
-)
 
-##test function to evaluate the AI output against expected and forbidden keywords
+@pytest.mark.parametrize("case", load_test_cases(), ids=lambda case: case["id"])
 def test_ai_output(case):
-
     result = evaluate_output(
         case["ai_output"],
         case["expected_keywords"],
-        case.get("forbidden_keywords")
+        case.get("forbidden_keywords"),
     )
+    assert result == "Correct", f"{case['id']} failed for question: {case['question']}"
 
-    print (f'{case["id"]}: {result}')
 
-    assert result == "Correct"    
+def test_missing_expected_keyword_is_rejected():
+    assert evaluate_output("Soft cotton tee", ["cotton", "available in blue"]) == "Wrong"
+
+
+def test_forbidden_keyword_is_rejected_case_insensitively():
+    assert evaluate_output("This item is FINAL SALE", ["sale"], ["final sale"]) == "Wrong"
+
+
+@pytest.mark.parametrize("invalid_output", ["", "   ", None, 12])
+def test_empty_or_non_text_output_is_rejected(invalid_output):
+    assert evaluate_output(invalid_output, ["shirt"]) == "Wrong"
