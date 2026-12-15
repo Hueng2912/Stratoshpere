@@ -1,5 +1,3 @@
-"""Keyword-based checks for generated clothing sale answers."""
-
 import json
 from pathlib import Path
 
