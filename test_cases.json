@@ -1,1309 +1,1293 @@
 [
   {
     "id": "TC001",
-    "question": "How much is the linen shirt?",
-    "ai_output": "The linen shirt is $38, reduced from $48 for this week's sale.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo thun cotton được làm từ chất liệu gì? Có phải là cotton không?",
+    "ai_output": "Có, áo thun cotton được làm từ chất liệu cotton, nhưng có thể có một số loại chất liệu khác được kết hợp hoặc thay thế cho cotton, tùy thuộc vào thiết kế và mục đích của sản phẩm.",
     "expected_keywords": [
-      "linen shirt",
-      "$38",
-      "sale"
+      "cotton",
+      "áo thun"
     ],
-    "forbidden_keywords": [
-      "$48 sale price",
-      "$28"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC002",
-    "question": "What sizes are available in the linen shirt?",
-    "ai_output": "The linen shirt is available in sizes XS through XXL.",
+    "difficulty": "cơ bản",
+    "question": "Vải cotton của áo thun cotton có thoáng mát không?",
+    "ai_output": "Vải cotton thường được biết đến với tính chất thấm hút và thoáng mát. Vải cotton có khả năng hút ẩm và thấm nước, giúp giữ cho cơ thể luôn thoáng mát và thoải mái.",
     "expected_keywords": [
-      "linen shirt",
-      "XS",
-      "XXL"
+      "cotton",
+      "thoáng mát",
+      "áo thun"
     ],
-    "forbidden_keywords": [
-      "one size only",
-      "sold out"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC003",
-    "question": "What colors does the linen shirt come in?",
-    "ai_output": "Choose the linen shirt in white, navy, or sage green.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo thun cotton có hợp để đi chơi hằng ngày không?",
+    "ai_output": "Mẫu áo thun cotton là lựa chọn tuyệt vời để đi chơi hằng ngày. Áo thun cotton mềm mại, thoải mái, và dễ thấm nước, giúp bạn cảm thấy tươi mát và thoải mái trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "linen shirt",
-      "white",
-      "navy",
-      "sage green"
+      "cotton",
+      "áo thun",
+      "mặc hằng ngày"
     ],
-    "forbidden_keywords": [
-      "black only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC004",
-    "question": "What is the linen shirt made of?",
-    "ai_output": "This shirt is made from 100% linen for a light, breathable feel.",
+    "difficulty": "cơ bản",
+    "question": "Áo thun cotton mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Áo thun cotton là lựa chọn phù hợp cho mùa hè. Vải cotton nhẹ, thấm nước nhanh, giúp giữ cho bạn thoải mái và thoáng mát trong thời gian dài.",
     "expected_keywords": [
-      "100% linen",
-      "breathable"
+      "cotton",
+      "áo thun",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "polyester",
-      "leather"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC005",
-    "question": "How should I wash the linen shirt?",
-    "ai_output": "Machine wash the linen shirt cold on a gentle cycle and hang it to dry.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua áo thun cotton để đi chơi hằng ngày vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Áo thun cotton là lựa chọn tuyệt vời cho mùa hè. Áo thun cotton nhẹ, thoải mái và dễ thấm nước, giúp bạn cảm thấy tươi mát và thoải mái trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "machine wash",
-      "cold",
-      "hang it to dry"
+      "cotton",
+      "áo thun",
+      "mặc hằng ngày",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "dry clean only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC006",
-    "question": "Is the linen shirt discounted?",
-    "ai_output": "Yes, save 20% on the linen shirt during our weekend clothing sale.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo sơ mi linen được làm từ chất liệu gì? Có phải là linen không?",
+    "ai_output": "Có, áo sơ mi linen được làm từ chất liệu linen. Linen là loại vải được tạo ra từ tinh bột cây lúa mì, có khả năng thấm nước tốt và giữ cho cơ thể luôn thoáng mát.",
     "expected_keywords": [
-      "save 20%",
-      "linen shirt",
-      "sale"
+      "vải lanh",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "no discount",
-      "50% off"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC007",
-    "question": "Is the linen shirt oversized?",
-    "ai_output": "The linen shirt has a relaxed fit; choose your usual size for an easy drape.",
+    "difficulty": "cơ bản",
+    "question": "Vải linen của áo sơ mi linen có nhẹ không?",
+    "ai_output": "Vải linen thường được biết đến với tính chất nhẹ và thoải mái. Linen là loại vải có độ bền cao và thường được sử dụng để làm áo sơ mi, áo khoác, và các loại trang phục khác.",
     "expected_keywords": [
-      "relaxed fit",
-      "usual size"
+      "vải lanh",
+      "nhẹ",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "slim fit"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC008",
-    "question": "Can I return the linen shirt?",
-    "ai_output": "You can return unworn linen shirts with tags within 30 days of delivery.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo sơ mi linen có hợp để đi làm công sở không?",
+    "ai_output": "Áo sơ mi linen có thể là một lựa chọn tốt cho công sở, vì chúng có tính mát và thoải mái, giúp bạn cảm thấy tự tin và chuyên nghiệp. Linen cũng là một chất liệu tự nhiên, giúp tạo cảm giác sang trọng và tinh tế. Tuy nhiên, bạn nên chọn áo sơ mi linen có màu sắc phù hợp và thiết kế đơn giản để đảm bảo sự chuyên nghiệp.",
     "expected_keywords": [
-      "return",
-      "unworn",
-      "tags",
-      "30 days"
+      "vải lanh",
+      "áo sơ mi",
+      "đi làm công sở"
     ],
-    "forbidden_keywords": [
-      "final sale",
-      "no returns"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC009",
-    "question": "How long will the linen shirt take to arrive?",
-    "ai_output": "Standard delivery for the linen shirt usually takes 3 to 5 business days.",
+    "difficulty": "cơ bản",
+    "question": "Áo sơ mi linen mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Áo sơ mi linen không phải là lựa chọn tốt nhất cho mùa hè. Vải linen có tính chất nặng, khó thấm nước, và thường được sử dụng cho mùa đông hoặc thời tiết khô ráo.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "vải lanh",
+      "áo sơ mi",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "same day",
-      "free overnight"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC010",
-    "question": "Is the linen shirt in stock?",
-    "ai_output": "The linen shirt is currently in stock in most sizes; select a size to see availability.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua áo sơ mi linen để đi làm công sở vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Áo sơ mi linen không phải là lựa chọn tốt nhất cho mùa hè, đặc biệt là khi đi làm công sở. Tuy nhiên, nếu bạn muốn duy trì phong cách lịch sự và chuyên nghiệp, áo sơ mi linen có thể là lựa chọn hợp lý. Tuy nhiên, nếu có thể, bạn nên xem xét các loại vải khác như cotton hoặc polyester để giữ cho bạn thoải mái và mát mẻ trong ngày làm việc.",
     "expected_keywords": [
-      "in stock",
-      "select a size"
+      "vải lanh",
+      "áo sơ mi",
+      "đi làm công sở",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "every size available",
-      "discontinued"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC011",
-    "question": "How much is the cotton T-shirt?",
-    "ai_output": "The cotton T-shirt costs $18, down from $24 in our current sale.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu đầm lụa được làm từ chất liệu gì? Có phải là silk không?",
+    "ai_output": "Có, áo đầm lụa được làm từ chất liệu lụa, nhưng không phải chỉ là lụa. Lụa có thể được trộn với các chất liệu khác như cotton, polyester, hoặc sợi tổng hợp để tạo ra một hỗn hợp có độ bền và độ mềm tốt hơn. Silk là một loại lụa cao cấp, nhưng không phải loại lụa được sử dụng để làm áo đầm lụa thông thường.",
     "expected_keywords": [
-      "cotton T-shirt",
-      "$18",
-      "sale"
+      "lụa",
+      "đầm"
     ],
-    "forbidden_keywords": [
-      "$12",
-      "$24 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC012",
-    "question": "Which sizes are offered for the cotton T-shirt?",
-    "ai_output": "The cotton T-shirt comes in XS, S, M, L, XL, and XXL.",
+    "difficulty": "cơ bản",
+    "question": "Vải silk của đầm lụa có mềm mại không?",
+    "ai_output": "Vải silk là loại vải mềm mại và tinh tế, nhưng không phải loại vải được sử dụng để làm đầm lụa. Silk thường được sử dụng để làm trang phục cao cấp, trang trọng, và tinh tế. Đầm lụa thường được làm từ một loại lụa khác, có thể là lụa tổng hợp hoặc lụa tự nhiên, nhưng không phải là silk.",
     "expected_keywords": [
-      "cotton T-shirt",
-      "XS",
-      "XXL"
+      "lụa",
+      "mềm mại",
+      "đầm"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC013",
-    "question": "Which colors are available for the cotton T-shirt?",
-    "ai_output": "The cotton T-shirt is available in black, white, and heather gray.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu đầm lụa có hợp để dự tiệc không?",
+    "ai_output": "Đầm lụa là lựa chọn tuyệt vời để dự tiệc. Vải lụa mềm mại và tinh tế, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh. Đầm lụa thường được thiết kế để mang lại phong cách và sự sang trọng, phù hợp với các dịp đặc biệt như tiệc, lễ hội, hoặc sự kiện trang trọng.",
     "expected_keywords": [
-      "cotton T-shirt",
-      "black",
-      "white",
-      "heather gray"
+      "lụa",
+      "đầm",
+      "dự tiệc"
     ],
-    "forbidden_keywords": [
-      "red only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC014",
-    "question": "What fabric is the cotton T-shirt?",
-    "ai_output": "It is made from 100% cotton with a soft, breathable finish.",
+    "difficulty": "cơ bản",
+    "question": "Đầm lụa mặc vào mùa xuân có phù hợp không?",
+    "ai_output": "Đầm lụa không phải là lựa chọn tốt nhất cho mùa xuân. mùa xuân thường có thời tiết ấm áp và thường xuyên có mưa, nên các trang phục nên được thiết kế để mang lại sự thoải mái và dễ thấm nước. Đầm lụa có tính chất nặng và khó thấm nước, nên không phải là lựa chọn tốt nhất cho mùa xuân.",
     "expected_keywords": [
-      "100% cotton",
-      "breathable"
+      "lụa",
+      "đầm",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "100% polyester"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC015",
-    "question": "How do I care for the cotton T-shirt?",
-    "ai_output": "Wash the cotton T-shirt in cold water with like colors and tumble dry low.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua đầm lụa để dự tiệc vào mùa xuân; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Đầm lụa không phải là lựa chọn tốt nhất cho mùa xuân. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự sang trọng, và bạn có thể chọn thiết kế đầm lụa có tính chất nhẹ và dễ thấm nước hơn, thì có thể là lựa chọn hợp lý.",
     "expected_keywords": [
-      "cold water",
-      "like colors",
-      "tumble dry low"
+      "lụa",
+      "đầm",
+      "dự tiệc",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "bleach",
-      "dry clean only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC016",
-    "question": "What is the T-shirt sale offer?",
-    "ai_output": "The cotton T-shirt is 25% off this week while supplies last.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần jean denim được làm từ chất liệu gì? Có phải là denim không?",
+    "ai_output": "Có, quần jean denim được làm từ chất liệu denim. Denim là loại vải được tạo ra từ cotton, và thường được sử dụng để làm quần jeans, áo khoác, và các loại trang phục khác.",
     "expected_keywords": [
-      "cotton T-shirt",
-      "25% off",
-      "this week"
+      "denim",
+      "quần"
     ],
-    "forbidden_keywords": [
-      "50% off",
-      "no sale"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC017",
-    "question": "What fit does the cotton T-shirt have?",
-    "ai_output": "This cotton T-shirt has a classic fit; order your regular size.",
+    "difficulty": "cơ bản",
+    "question": "Vải denim của quần jean denim có bền không?",
+    "ai_output": "Vải denim thường được biết đến với tính chất bền và thời gian sử dụng lâu dài. Denim là loại vải có độ bền cao và thường được sử dụng để làm quần jeans, áo khoác, và các loại trang phục khác.",
     "expected_keywords": [
-      "classic fit",
-      "regular size"
+      "denim",
+      "bền",
+      "quần"
     ],
-    "forbidden_keywords": [
-      "oversized fit"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC018",
-    "question": "Can I return the cotton T-shirt?",
-    "ai_output": "Return the unworn T-shirt with its tags within 30 days for a refund.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần jean denim có hợp để mặc thường ngày không?",
+    "ai_output": "Quần jean denim là lựa chọn tuyệt vời để mặc thường ngày. Quần jeans denim thường được thiết kế để mang lại sự thoải mái và dễ dàng sử dụng, và có thể được mặc trong nhiều hoàn cảnh khác nhau.",
     "expected_keywords": [
-      "unworn",
-      "tags",
-      "30 days",
-      "refund"
+      "denim",
+      "quần",
+      "mặc hằng ngày"
     ],
-    "forbidden_keywords": [
-      "final sale"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC019",
-    "question": "When will my T-shirt arrive?",
-    "ai_output": "T-shirt orders ship by standard delivery in about 3 to 5 business days.",
+    "difficulty": "cơ bản",
+    "question": "Quần jean denim mặc vào mùa thu có phù hợp không?",
+    "ai_output": "Quần jean denim có thể là lựa chọn phù hợp cho mùa thu, tùy thuộc vào loại quần jeans denim và phong cách thiết kế. Các loại quần jeans denim có độ dày và chất liệu dày hơn thường được sử dụng cho mùa đông, trong khi các loại quần jeans denim có độ mỏng và chất liệu nhẹ hơn thường được sử dụng cho mùa xuân và mùa hè.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "denim",
+      "quần",
+      "mùa thu"
     ],
-    "forbidden_keywords": [
-      "one day guaranteed"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC020",
-    "question": "Is the black cotton T-shirt available?",
-    "ai_output": "The black cotton T-shirt is available; check the size selector for current stock.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua quần jean denim để mặc thường ngày vào mùa thu; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Quần jean denim là lựa chọn tuyệt vời để mặc thường ngày vào mùa thu. Quần jeans denim có tính chất bền, thoải mái và dễ dàng sử dụng, và có thể được mặc trong nhiều hoàn cảnh khác nhau.",
     "expected_keywords": [
-      "black cotton T-shirt",
-      "available",
-      "size selector"
+      "denim",
+      "quần",
+      "mặc hằng ngày",
+      "mùa thu"
     ],
-    "forbidden_keywords": [
-      "sold out"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC021",
-    "question": "What is the price of the denim jacket?",
-    "ai_output": "The denim jacket is on sale for $64, reduced from $80.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu bộ đồ tập polyester được làm từ chất liệu gì? Có phải là polyester không?",
+    "ai_output": "Có, bộ đồ tập polyester được làm từ chất liệu polyester. Polyester là loại vải tổng hợp được tạo ra từ chất liệu tổng hợp và thường được sử dụng để làm bộ đồ tập, quần áo thể thao, và các loại trang phục khác.",
     "expected_keywords": [
-      "denim jacket",
-      "$64",
-      "sale"
+      "polyester",
+      "đồ thể thao"
     ],
-    "forbidden_keywords": [
-      "$40",
-      "$80 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC022",
-    "question": "What sizes does the denim jacket come in?",
-    "ai_output": "The denim jacket is offered in sizes XS through XL.",
+    "difficulty": "cơ bản",
+    "question": "Vải polyester của bộ đồ tập polyester có nhanh khô không?",
+    "ai_output": "Vải polyester thường được biết đến với tính chất nhanh khô và dễ dàng lau chùi. Polyester là loại vải tổng hợp có độ bền cao và thường được sử dụng để làm bộ đồ tập, quần áo thể thao, và các loại trang phục khác.",
     "expected_keywords": [
-      "denim jacket",
-      "XS",
-      "XL"
+      "polyester",
+      "nhanh khô",
+      "đồ thể thao"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC023",
-    "question": "What colors can I buy the denim jacket in?",
-    "ai_output": "Choose the denim jacket in classic blue or washed black.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu bộ đồ tập polyester có hợp để tập gym không?",
+    "ai_output": "Bộ đồ tập polyester là lựa chọn tuyệt vời để tập gym. Polyester là loại vải tổng hợp nhẹ, thấm nước nhanh và dễ dàng lau chùi, giúp bạn cảm thấy thoải mái và thoải mái trong quá trình tập luyện.",
     "expected_keywords": [
-      "denim jacket",
-      "classic blue",
-      "washed black"
+      "polyester",
+      "đồ thể thao",
+      "tập thể thao"
     ],
-    "forbidden_keywords": [
-      "white only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC024",
-    "question": "Is the denim jacket real denim?",
-    "ai_output": "The jacket is made from durable cotton denim with a little stretch for comfort.",
+    "difficulty": "cơ bản",
+    "question": "Bộ đồ tập polyester mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Bộ đồ tập polyester có thể không phải là lựa chọn tốt nhất cho mùa hè. Polyester có tính chất nặng, khó thấm nước, và thường được sử dụng cho mùa đông hoặc thời tiết khô ráo. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự thoải mái, có thể là lựa chọn hợp lý.",
     "expected_keywords": [
-      "cotton denim",
-      "stretch",
-      "comfort"
+      "polyester",
+      "đồ thể thao",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "faux leather"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC025",
-    "question": "How should I clean the denim jacket?",
-    "ai_output": "Turn the denim jacket inside out and machine wash cold with similar colors.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua bộ đồ tập polyester để tập gym vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Bộ đồ tập polyester là lựa chọn hợp lý để tập gym vào mùa hè. Polyester là loại vải tổng hợp nhẹ, thấm nước nhanh và dễ dàng lau chùi, giúp bạn cảm thấy thoải mái và thoải mái trong quá trình tập luyện.",
     "expected_keywords": [
-      "inside out",
-      "machine wash cold",
-      "similar colors"
+      "polyester",
+      "đồ thể thao",
+      "tập thể thao",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "hot wash"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC026",
-    "question": "Is there a deal on the denim jacket?",
-    "ai_output": "Save 20% on the denim jacket through Sunday; the discount is applied at checkout.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo khoác len được làm từ chất liệu gì? Có phải là wool không?",
+    "ai_output": "Có, áo khoác len được làm từ chất liệu len. Wool là loại vải tự nhiên được tạo ra từ lông của các động vật, và thường được sử dụng để làm áo khoác, mũ, và các loại trang phục khác.",
     "expected_keywords": [
-      "save 20%",
-      "through Sunday",
-      "checkout"
+      "len",
+      "áo khoác"
     ],
-    "forbidden_keywords": [
-      "50% off",
-      "coupon required"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC027",
-    "question": "How does the denim jacket fit?",
-    "ai_output": "The denim jacket has a regular fit with room for a light layer underneath.",
+    "difficulty": "cơ bản",
+    "question": "Vải wool của áo khoác len có giữ ấm không?",
+    "ai_output": "Vải wool thường được biết đến với tính chất giữ ấm và chống gió. Wool là loại vải tự nhiên có khả năng giữ ấm và chống gió, giúp giữ cho cơ thể ấm áp trong thời tiết lạnh.",
     "expected_keywords": [
-      "regular fit",
-      "light layer"
+      "len",
+      "giữ ấm",
+      "áo khoác"
     ],
-    "forbidden_keywords": [
-      "skinny fit"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC028",
-    "question": "Can I return a denim jacket?",
-    "ai_output": "Unworn denim jackets with original tags may be returned within 30 days.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo khoác len có hợp để đi ngoài trời không?",
+    "ai_output": "Áo khoác len có thể là lựa chọn hợp lý để đi ngoài trời, tùy thuộc vào loại áo khoác len và phong cách thiết kế. Áo khoác len thường được thiết kế để mang lại sự thoải mái và giữ ấm trong thời tiết lạnh. Tuy nhiên, nếu bạn muốn đi ngoài trời trong thời tiết nóng hoặc mưa, có thể cần chọn loại áo khoác len có tính chất thấm nước và nhẹ hơn.",
     "expected_keywords": [
-      "unworn",
-      "original tags",
-      "30 days"
+      "len",
+      "áo khoác",
+      "hoạt động ngoài trời"
     ],
-    "forbidden_keywords": [
-      "no returns"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC029",
-    "question": "How is the denim jacket shipped?",
-    "ai_output": "We ship the denim jacket with standard delivery, typically arriving in 3 to 5 business days.",
+    "difficulty": "cơ bản",
+    "question": "Áo khoác len mặc vào mùa đông có phù hợp không?",
+    "ai_output": "Áo khoác len là lựa chọn tuyệt vời để mặc vào mùa đông. Áo khoác len thường được thiết kế để mang lại sự thoải mái và giữ ấm trong thời tiết lạnh, và là lựa chọn phổ biến cho mùa đông.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "len",
+      "áo khoác",
+      "mùa đông"
     ],
-    "forbidden_keywords": [
-      "same day delivery"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC030",
-    "question": "Is the denim jacket available now?",
-    "ai_output": "The denim jacket is available online; stock can vary by color and size.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua áo khoác len để đi ngoài trời vào mùa đông; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Áo khoác len là lựa chọn hợp lý để đi ngoài trời vào mùa đông. Áo khoác len thường được thiết kế để mang lại sự thoải mái và giữ ấm trong thời tiết lạnh, giúp bạn cảm thấy thoải mái và ấm áp trong quá trình đi ngoài trời.",
     "expected_keywords": [
-      "available online",
-      "color",
-      "size"
+      "len",
+      "áo khoác",
+      "hoạt động ngoài trời",
+      "mùa đông"
     ],
-    "forbidden_keywords": [
-      "discontinued"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC031",
-    "question": "How much are the joggers?",
-    "ai_output": "The fleece joggers are $32, currently marked down from $40.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo khoác nylon được làm từ chất liệu gì? Có phải là nylon không?",
+    "ai_output": "Có, áo khoác nylon được làm từ chất liệu nylon. Nylon là loại vải tổng hợp được tạo ra từ chất liệu tổng hợp và thường được sử dụng để làm áo khoác, mũ, và các loại trang phục khác.",
     "expected_keywords": [
-      "fleece joggers",
-      "$32",
-      "marked down"
+      "nylon",
+      "áo khoác"
     ],
-    "forbidden_keywords": [
-      "$20",
-      "$40 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC032",
-    "question": "What sizes are the fleece joggers available in?",
-    "ai_output": "Fleece joggers are available in XS, S, M, L, and XL.",
+    "difficulty": "cơ bản",
+    "question": "Vải nylon của áo khoác nylon có kháng nước không?",
+    "ai_output": "Vải nylon thường được biết đến với tính chất kháng nước và chống thấm nước. Nylon là loại vải tổng hợp có độ bền cao và thường được sử dụng để làm áo khoác, mũ, và các loại trang phục khác, giúp giữ cho cơ thể khô ráo trong thời tiết mưa hoặc ẩm ướt.",
     "expected_keywords": [
-      "fleece joggers",
-      "XS",
-      "XL"
+      "nylon",
+      "kháng nước",
+      "áo khoác"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC033",
-    "question": "Which colors do the joggers come in?",
-    "ai_output": "The joggers come in charcoal, navy, and heather gray.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo khoác nylon có hợp để đi ngoài trời không?",
+    "ai_output": "Áo khoác nylon là lựa chọn hợp lý để đi ngoài trời, đặc biệt là trong thời tiết mưa hoặc ẩm ướt. Áo khoác nylon thường được thiết kế để mang lại sự thoải mái và kháng nước, giúp giữ cho cơ thể khô ráo và thoải mái.",
     "expected_keywords": [
-      "joggers",
-      "charcoal",
-      "navy",
-      "heather gray"
+      "nylon",
+      "áo khoác",
+      "hoạt động ngoài trời"
     ],
-    "forbidden_keywords": [
-      "green only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC034",
-    "question": "What are the joggers made from?",
-    "ai_output": "These joggers use a soft cotton-polyester fleece blend.",
+    "difficulty": "cơ bản",
+    "question": "Áo khoác nylon mặc vào mùa mưa có phù hợp không?",
+    "ai_output": "Áo khoác nylon là lựa chọn tuyệt vời để mặc vào mùa mưa. Áo khoác nylon thường được thiết kế để mang lại sự thoải mái và kháng nước, giúp giữ cho cơ thể khô ráo và thoải mái trong thời tiết mưa.",
     "expected_keywords": [
-      "cotton-polyester",
-      "fleece blend"
+      "nylon",
+      "áo khoác",
+      "mùa mưa"
     ],
-    "forbidden_keywords": [
-      "100% silk"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC035",
-    "question": "How do I wash these joggers?",
-    "ai_output": "Machine wash the joggers cold and tumble dry on low heat.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua áo khoác nylon để đi ngoài trời vào mùa mưa; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Áo khoác nylon là lựa chọn hợp lý để đi ngoài trời vào mùa mưa. Áo khoác nylon thường được thiết kế để mang lại sự thoải mái và kháng nước, giúp giữ cho cơ thể khô ráo và thoải mái trong thời tiết mưa.",
     "expected_keywords": [
-      "machine wash",
-      "cold",
-      "low heat"
+      "nylon",
+      "áo khoác",
+      "hoạt động ngoài trời",
+      "mùa mưa"
     ],
-    "forbidden_keywords": [
-      "dry clean only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC036",
-    "question": "Are joggers included in the sale?",
-    "ai_output": "Yes, fleece joggers are 20% off through the end of the month.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần legging lycra được làm từ chất liệu gì? Có phải là spandex không?",
+    "ai_output": "Có, quần legging lycra được làm từ chất liệu lycra. Lycra là loại chất liệu tổng hợp được tạo ra từ polyethylene terephthalate (PET) và thường được sử dụng để làm quần áo thể thao, bao gồm quần legging. Spandex là một loại chất liệu tổng hợp khác, thường được sử dụng để làm quần áo có độ giãn nở cao.",
     "expected_keywords": [
-      "fleece joggers",
-      "20% off",
-      "end of the month"
+      "spandex",
+      "đồ thể thao"
     ],
-    "forbidden_keywords": [
-      "full price only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC037",
-    "question": "What fit are the joggers?",
-    "ai_output": "The joggers have a tapered leg and an elastic waistband for a relaxed fit.",
+    "difficulty": "cơ bản",
+    "question": "Vải spandex của quần legging lycra có co giãn không?",
+    "ai_output": "Vải spandex thường được biết đến với tính chất co giãn cao. Spandex là loại chất liệu tổng hợp có độ giãn nở cao, giúp quần legging lycra có độ co giãn và thoải mái khi mặc.",
     "expected_keywords": [
-      "tapered leg",
-      "elastic waistband",
-      "relaxed fit"
+      "spandex",
+      "co giãn",
+      "đồ thể thao"
     ],
-    "forbidden_keywords": [
-      "straight leg only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC038",
-    "question": "Can I return joggers if they do not fit?",
-    "ai_output": "Unworn joggers with tags can be returned within 30 days of delivery.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần legging lycra có hợp để tập luyện không?",
+    "ai_output": "Quần legging lycra là lựa chọn tuyệt vời để tập luyện. Quần legging lycra thường được thiết kế để mang lại sự thoải mái và độ co giãn cao, giúp bạn cảm thấy thoải mái và thoải mái trong quá trình tập luyện.",
     "expected_keywords": [
-      "unworn",
-      "tags",
-      "30 days"
+      "spandex",
+      "đồ thể thao",
+      "tập thể thao"
     ],
-    "forbidden_keywords": [
-      "final sale"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC039",
-    "question": "How quickly are joggers delivered?",
-    "ai_output": "Joggers ship with standard delivery and usually arrive in 3 to 5 business days.",
+    "difficulty": "cơ bản",
+    "question": "Quần legging lycra mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Quần legging lycra có thể không phải là lựa chọn tốt nhất cho mùa hè. Quần legging lycra thường được thiết kế để mang lại sự thoải mái và độ co giãn cao, nhưng có thể quá nóng và khó thấm nước cho mùa hè. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự thoải mái, có thể là lựa chọn hợp lý.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "spandex",
+      "đồ thể thao",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "overnight guaranteed"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC040",
-    "question": "Are the charcoal joggers in stock?",
-    "ai_output": "Charcoal joggers are listed online; choose your size to confirm current stock.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua quần legging lycra để tập luyện vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Quần legging lycra có thể không phải là lựa chọn tốt nhất cho mùa hè. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự thoải mái, hoặc tập luyện trong thời gian ngắn, quần legging lycra có thể là lựa chọn hợp lý.",
     "expected_keywords": [
-      "charcoal joggers",
-      "choose your size",
-      "stock"
+      "spandex",
+      "đồ thể thao",
+      "tập thể thao",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "sold out in all sizes"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC041",
-    "question": "What is the sale price for the summer dress?",
-    "ai_output": "The floral summer dress is $54 during the sale, reduced from $68.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo voan chiffon được làm từ chất liệu gì? Có phải là chiffon không?",
+    "ai_output": "Có, áo voan chiffon được làm từ chất liệu chiffon. Chiffon là loại vải nhẹ, mềm mại và trang nhã, thường được sử dụng để làm áo voan, váy, và các loại trang phục khác.",
     "expected_keywords": [
-      "summer dress",
-      "$54",
-      "sale"
+      "voan",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "$34",
-      "$68 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC042",
-    "question": "What sizes does the floral dress come in?",
-    "ai_output": "The floral dress is available in sizes XS through XXL.",
+    "difficulty": "cơ bản",
+    "question": "Vải chiffon của áo voan chiffon có mỏng nhẹ không?",
+    "ai_output": "Vải chiffon thường được biết đến với tính chất mỏng nhẹ và trang nhã. Chiffon là loại vải nhẹ, mềm mại và trang nhã, giúp tạo ra phong cách và sự sang trọng cho áo voan.",
     "expected_keywords": [
-      "floral dress",
-      "XS",
-      "XXL"
+      "voan",
+      "nhẹ",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC043",
-    "question": "What colors are available for the summer dress?",
-    "ai_output": "This summer dress comes in floral blue and floral coral prints.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo voan chiffon có hợp để dự tiệc không?",
+    "ai_output": "Áo voan chiffon là lựa chọn tuyệt vời để dự tiệc. Áo voan chiffon thường được thiết kế để mang lại sự trang nhã và sang trọng, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "summer dress",
-      "floral blue",
-      "floral coral"
+      "voan",
+      "áo sơ mi",
+      "dự tiệc"
     ],
-    "forbidden_keywords": [
-      "solid black only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC044",
-    "question": "What material is the summer dress?",
-    "ai_output": "The summer dress is made from lightweight, breathable viscose.",
+    "difficulty": "cơ bản",
+    "question": "Áo voan chiffon mặc vào mùa xuân có phù hợp không?",
+    "ai_output": "Áo voan chiffon có thể là lựa chọn phù hợp cho mùa xuân, tùy thuộc vào phong cách thiết kế và màu sắc của áo. Chiffon là loại vải nhẹ, mềm mại và trang nhã, giúp tạo ra phong cách và sự sang trọng cho áo voan, dù là mùa xuân hay mùa hè.",
     "expected_keywords": [
-      "lightweight",
-      "breathable",
-      "viscose"
+      "voan",
+      "áo sơ mi",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "leather"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC045",
-    "question": "How should I wash the summer dress?",
-    "ai_output": "Hand wash the summer dress in cold water and lay it flat to dry.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua áo voan chiffon để dự tiệc vào mùa xuân; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Áo voan chiffon là lựa chọn hợp lý để dự tiệc vào mùa xuân. Áo voan chiffon thường được thiết kế để mang lại sự trang nhã và sang trọng, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "hand wash",
-      "cold water",
-      "lay it flat to dry"
+      "voan",
+      "áo sơ mi",
+      "dự tiệc",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "hot wash"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC046",
-    "question": "Is the summer dress discounted?",
-    "ai_output": "Get 20% off the summer dress during our seasonal clothing sale.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu váy satin được làm từ chất liệu gì? Có phải là satin không?",
+    "ai_output": "Có, váy satin được làm từ chất liệu satin. Satin là loại vải mịn, mềm mại và sang trọng, thường được sử dụng để làm váy, váy trang trọng, và các loại trang phục khác.",
     "expected_keywords": [
-      "20% off",
-      "summer dress",
-      "sale"
+      "satin",
+      "đầm"
     ],
-    "forbidden_keywords": [
-      "no discount"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC047",
-    "question": "What is the fit of the summer dress?",
-    "ai_output": "The dress has a relaxed fit with an adjustable waist tie.",
+    "difficulty": "cơ bản",
+    "question": "Vải satin của váy satin có mềm mại không?",
+    "ai_output": "Vải satin thường được biết đến với tính chất mềm mại và sang trọng. Satin là loại vải mịn, mềm mại và có độ bóng cao, giúp tạo ra phong cách và sự sang trọng cho váy.",
     "expected_keywords": [
-      "relaxed fit",
-      "adjustable waist tie"
+      "satin",
+      "mềm mại",
+      "đầm"
     ],
-    "forbidden_keywords": [
-      "bodycon fit"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC048",
-    "question": "What is the return window for the dress?",
-    "ai_output": "Return the unworn dress with tags within 30 days of delivery.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu váy satin có hợp để đi tiệc không?",
+    "ai_output": "Váy satin là lựa chọn tuyệt vời để đi tiệc. Váy satin thường được thiết kế để mang lại sự sang trọng và trang nhã, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "unworn",
-      "tags",
-      "30 days"
+      "satin",
+      "đầm",
+      "dự tiệc"
     ],
-    "forbidden_keywords": [
-      "no returns"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC049",
-    "question": "How long does dress shipping take?",
-    "ai_output": "Standard shipping for the dress takes approximately 3 to 5 business days.",
+    "difficulty": "cơ bản",
+    "question": "Váy satin mặc vào mùa xuân có phù hợp không?",
+    "ai_output": "Váy satin có thể là lựa chọn phù hợp cho mùa xuân, tùy thuộc vào màu sắc, phong cách thiết kế và độ mỏng của váy. Váy satin thường được sử dụng cho các dịp trang trọng và đặc biệt, nhưng cũng có thể phù hợp cho mùa xuân nếu được thiết kế phù hợp.",
     "expected_keywords": [
-      "standard shipping",
-      "3 to 5 business days"
+      "satin",
+      "đầm",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "same day guaranteed"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC050",
-    "question": "Is the floral dress still available?",
-    "ai_output": "The floral dress is available while supplies last; confirm your size on the product page.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua váy satin để đi tiệc vào mùa xuân; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Váy satin là lựa chọn hợp lý để đi tiệc vào mùa xuân. Váy satin thường được thiết kế để mang lại sự sang trọng và trang nhã, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "available",
-      "supplies last",
-      "size"
+      "satin",
+      "đầm",
+      "dự tiệc",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "discontinued"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC051",
-    "question": "How much is the hoodie?",
-    "ai_output": "The pullover hoodie costs $45, down from $55 in the current promotion.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo nhung velvet được làm từ chất liệu gì? Có phải là velvet không?",
+    "ai_output": "Có, áo nhung velvet được làm từ chất liệu velvet. Velvet là loại vải có mặt trên được tạo từ các sợi nhung được buộc lại bằng chỉ, tạo ra một mặt trên mềm mại và sang trọng. Velvet thường được sử dụng để làm áo, mũ, và các loại trang phục khác.",
     "expected_keywords": [
-      "pullover hoodie",
-      "$45",
-      "promotion"
+      "nhung",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "$25",
-      "$55 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC052",
-    "question": "What hoodie sizes do you have?",
-    "ai_output": "The hoodie comes in sizes S through XXL.",
+    "difficulty": "cơ bản",
+    "question": "Vải velvet của áo nhung velvet có ấm không?",
+    "ai_output": "Vải velvet thường được biết đến với tính chất ấm áp và mềm mại. Velvet là loại vải có mặt trên được tạo từ các sợi nhung, giúp tạo ra một cảm giác ấm áp và thoải mái khi mặc.",
     "expected_keywords": [
-      "hoodie",
-      "S",
-      "XXL"
+      "nhung",
+      "giữ ấm",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC053",
-    "question": "Which colors are offered for the hoodie?",
-    "ai_output": "Choose the hoodie in black, cream, or forest green.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu áo nhung velvet có hợp để dự tiệc trang trọng không?",
+    "ai_output": "Áo nhung velvet là lựa chọn tuyệt vời để dự tiệc trang trọng. Áo nhung velvet thường được thiết kế để mang lại sự sang trọng và ấm áp, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "hoodie",
-      "black",
-      "cream",
-      "forest green"
+      "nhung",
+      "áo sơ mi",
+      "dự tiệc"
     ],
-    "forbidden_keywords": [
-      "red only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC054",
-    "question": "What is the hoodie fabric?",
-    "ai_output": "The hoodie is made from a cotton-rich fleece blend with a brushed interior.",
+    "difficulty": "cơ bản",
+    "question": "Áo nhung velvet mặc vào mùa đông có phù hợp không?",
+    "ai_output": "Áo nhung velvet là lựa chọn phù hợp cho mùa đông. Áo nhung velvet thường được thiết kế để mang lại sự ấm áp và thoải mái, giúp giữ cho bạn ấm áp trong thời tiết lạnh.",
     "expected_keywords": [
-      "cotton-rich",
-      "fleece blend",
-      "brushed interior"
+      "nhung",
+      "áo sơ mi",
+      "mùa đông"
     ],
-    "forbidden_keywords": [
-      "wool only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC055",
-    "question": "How do I wash the hoodie?",
-    "ai_output": "Wash the hoodie inside out in cold water and tumble dry on low.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua áo nhung velvet để dự tiệc trang trọng vào mùa đông; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Áo nhung velvet là lựa chọn hợp lý để dự tiệc trang trọng vào mùa đông. Áo nhung velvet thường được thiết kế để mang lại sự sang trọng và ấm áp, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "inside out",
-      "cold water",
-      "low"
+      "nhung",
+      "áo sơ mi",
+      "dự tiệc",
+      "mùa đông"
     ],
-    "forbidden_keywords": [
-      "dry clean only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC056",
-    "question": "Is the hoodie on sale?",
-    "ai_output": "Save 18% on the hoodie during our limited-time apparel sale.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu đầm viscose được làm từ chất liệu gì? Có phải là viscose không?",
+    "ai_output": "Có, đầm viscose được làm từ chất liệu viscose. Viscose là loại vải tổng hợp được tạo ra từ cellulose, một chất liệu có nguồn gốc từ cây cối, thường được sử dụng để làm đầm, váy, và các loại trang phục khác.",
     "expected_keywords": [
-      "save 18%",
-      "hoodie",
-      "apparel sale"
+      "viscose",
+      "đầm"
     ],
-    "forbidden_keywords": [
-      "50% off"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC057",
-    "question": "Does the hoodie fit oversized?",
-    "ai_output": "The hoodie has an oversized fit; size down for a closer fit.",
+    "difficulty": "cơ bản",
+    "question": "Vải viscose của đầm viscose có thoáng khí không?",
+    "ai_output": "Vải viscose thường được biết đến với tính chất không thoáng khí. Viscose là loại vải tổng hợp có tính chất không thấm nước và không thoáng khí, giúp giữ cho đầm được sạch sẽ và không bị nước thấm qua.",
     "expected_keywords": [
-      "oversized fit",
-      "size down"
+      "viscose",
+      "thoáng mát",
+      "đầm"
     ],
-    "forbidden_keywords": [
-      "slim fit"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC058",
-    "question": "Can I return the hoodie?",
-    "ai_output": "You may return an unworn hoodie with tags within 30 days.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu đầm viscose có hợp để đi chơi không?",
+    "ai_output": "Đầm viscose có thể không phải là lựa chọn tốt nhất để đi chơi. Đầm viscose thường được thiết kế để mang lại sự sang trọng và tinh tế, nhưng cũng có thể bị xem là quá trang trọng hoặc không thoải mái để đi chơi. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự sang trọng, có thể là lựa chọn hợp lý.",
     "expected_keywords": [
-      "unworn",
-      "tags",
-      "30 days"
+      "viscose",
+      "đầm",
+      "mặc hằng ngày"
     ],
-    "forbidden_keywords": [
-      "final sale"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC059",
-    "question": "When will the hoodie be delivered?",
-    "ai_output": "Expect hoodie delivery in 3 to 5 business days with standard shipping.",
+    "difficulty": "cơ bản",
+    "question": "Đầm viscose mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Đầm viscose có thể không phải là lựa chọn tốt nhất cho mùa hè. Viscose là loại vải tổng hợp có tính chất không thấm nước và không thoáng khí, giúp giữ cho đầm được sạch sẽ và không bị nước thấm qua. Tuy nhiên, mùa hè thường có thời tiết nóng và ẩm ướt, nên đầm viscose có thể không phù hợp cho mùa này.",
     "expected_keywords": [
-      "3 to 5 business days",
-      "standard shipping"
+      "viscose",
+      "đầm",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "overnight guaranteed"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC060",
-    "question": "Is the cream hoodie available in medium?",
-    "ai_output": "The cream hoodie is listed in medium; verify live availability on the size selector.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua đầm viscose để đi chơi vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Đầm viscose không phải là lựa chọn tốt nhất cho mùa hè. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự sang trọng, có thể là lựa chọn hợp lý. Bạn có thể cân nhắc chọn loại đầm khác, như đầm cotton hoặc đầm linen, để phù hợp với mùa hè.",
     "expected_keywords": [
-      "cream hoodie",
-      "medium",
-      "availability"
+      "viscose",
+      "đầm",
+      "mặc hằng ngày",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "guaranteed in stock"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC061",
-    "question": "What is the price of the leggings?",
-    "ai_output": "The high-rise leggings are $28, discounted from $36 this week.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần tây polyester được làm từ chất liệu gì? Có phải là polyester không?",
+    "ai_output": "Có, quần tây polyester được làm từ chất liệu polyester. Polyester là loại vải tổng hợp được tạo ra từ chất liệu tổng hợp và thường được sử dụng để làm quần tây, quần áo thể thao, và các loại trang phục khác.",
     "expected_keywords": [
-      "high-rise leggings",
-      "$28",
-      "discounted"
+      "polyester",
+      "quần tây"
     ],
-    "forbidden_keywords": [
-      "$18",
-      "$36 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC062",
-    "question": "Which sizes can I get in the leggings?",
-    "ai_output": "The leggings are available in XS, S, M, L, and XL.",
+    "difficulty": "cơ bản",
+    "question": "Vải polyester của quần tây polyester có ít nhăn không?",
+    "ai_output": "Vải polyester thường được biết đến với tính chất ít nhăn. Polyester là loại vải tổng hợp có độ bền cao và thường được sử dụng để làm quần tây, quần áo thể thao, và các loại trang phục khác. Vải polyester thường có độ bền cao và ít nhăn, giúp quần tây của bạn trông sạch sẽ và tươi mới.",
     "expected_keywords": [
-      "leggings",
-      "XS",
-      "XL"
+      "polyester",
+      "ít nhăn",
+      "quần tây"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC063",
-    "question": "What colors do the leggings come in?",
-    "ai_output": "The high-rise leggings come in black, plum, and deep teal.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần tây polyester có hợp để đi làm văn phòng không?",
+    "ai_output": "Quần tây polyester là lựa chọn hợp lý để đi làm văn phòng. Quần tây polyester thường được thiết kế để mang lại sự thoải mái và chuyên nghiệp, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "high-rise leggings",
-      "black",
-      "plum",
-      "deep teal"
+      "polyester",
+      "quần tây",
+      "đi làm công sở"
     ],
-    "forbidden_keywords": [
-      "white only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC064",
-    "question": "What fabric are the leggings made from?",
-    "ai_output": "These leggings are made from a stretchy nylon and elastane blend.",
+    "difficulty": "cơ bản",
+    "question": "Quần tây polyester mặc vào mùa thu có phù hợp không?",
+    "ai_output": "Quần tây polyester có thể là lựa chọn phù hợp cho mùa thu. Quần tây polyester thường được thiết kế để mang lại sự thoải mái và chuyên nghiệp, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh. Mùa thu thường có thời tiết ấm áp, nên quần tây polyester có thể là lựa chọn phù hợp cho mùa này.",
     "expected_keywords": [
-      "nylon",
-      "elastane",
-      "stretchy"
+      "polyester",
+      "quần tây",
+      "mùa thu"
     ],
-    "forbidden_keywords": [
-      "cotton only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC065",
-    "question": "How should I care for the leggings?",
-    "ai_output": "Machine wash the leggings cold and avoid fabric softener to protect their stretch.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua quần tây polyester để đi làm văn phòng vào mùa thu; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Quần tây polyester là lựa chọn hợp lý để đi làm văn phòng vào mùa thu. Quần tây polyester thường được thiết kế để mang lại sự thoải mái và chuyên nghiệp, giúp bạn cảm thấy thoải mái và tự tin trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "machine wash",
-      "cold",
-      "fabric softener"
+      "polyester",
+      "quần tây",
+      "đi làm công sở",
+      "mùa thu"
     ],
-    "forbidden_keywords": [
-      "hot water"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC066",
-    "question": "Are these leggings part of the sale?",
-    "ai_output": "The high-rise leggings are 20% off until Sunday.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần short cotton được làm từ chất liệu gì? Có phải là cotton không?",
+    "ai_output": "Có, quần short cotton được làm từ chất liệu cotton. Cotton là loại vải tự nhiên được tạo ra từ tinh bột cây cối, và thường được sử dụng để làm quần áo thể thao, bao gồm quần short.",
     "expected_keywords": [
-      "high-rise leggings",
-      "20% off",
-      "Sunday"
+      "cotton",
+      "quần short"
     ],
-    "forbidden_keywords": [
-      "no sale"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC067",
-    "question": "What fit do the leggings have?",
-    "ai_output": "They feature a high-rise waistband and a full-length, compressive fit.",
+    "difficulty": "cơ bản",
+    "question": "Vải cotton của quần short cotton có thấm hút mồ hôi không?",
+    "ai_output": "Vải cotton thường được biết đến với tính chất thấm hút mồ hôi. Cotton là loại vải tự nhiên có khả năng thấm hút mồ hôi, giúp giữ cho cơ thể thoải mái và khô ráo trong thời gian tập luyện.",
     "expected_keywords": [
-      "high-rise waistband",
-      "full-length",
-      "compressive fit"
+      "cotton",
+      "thấm hút mồ hôi",
+      "quần short"
     ],
-    "forbidden_keywords": [
-      "low rise"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC068",
-    "question": "What is the leggings return policy?",
-    "ai_output": "Leggings must be unworn with tags attached to qualify for a return within 30 days.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu quần short cotton có hợp để mặc hằng ngày không?",
+    "ai_output": "Quần short cotton là lựa chọn hợp lý để mặc hằng ngày. Quần short cotton thường được thiết kế để mang lại sự thoải mái và dễ dàng sử dụng, giúp bạn cảm thấy thoải mái và thoải mái trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "unworn",
-      "tags attached",
-      "30 days"
+      "cotton",
+      "quần short",
+      "mặc hằng ngày"
     ],
-    "forbidden_keywords": [
-      "worn items accepted"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC069",
-    "question": "How long does leggings shipping take?",
-    "ai_output": "Standard delivery usually brings leggings in 3 to 5 business days.",
+    "difficulty": "cơ bản",
+    "question": "Quần short cotton mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Quần short cotton có thể là lựa chọn phù hợp cho mùa hè. Quần short cotton thường được thiết kế để mang lại sự thoải mái và dễ dàng sử dụng, giúp bạn cảm thấy thoải mái và thoải mái trong thời gian tập luyện hoặc đi chơi trong mùa hè.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "cotton",
+      "quần short",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "same day"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC070",
-    "question": "Are black leggings in stock?",
-    "ai_output": "Black leggings are listed for sale; select a size to check current inventory.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua quần short cotton để mặc hằng ngày vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Quần short cotton là lựa chọn hợp lý để mặc hằng ngày vào mùa hè. Quần short cotton thường được thiết kế để mang lại sự thoải mái và dễ dàng sử dụng, giúp bạn cảm thấy thoải mái và thoải mái trong mọi hoàn cảnh.",
     "expected_keywords": [
-      "black leggings",
-      "select a size",
-      "inventory"
+      "cotton",
+      "quần short",
+      "mặc hằng ngày",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "all sizes sold out"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC071",
-    "question": "How much is the polo shirt?",
-    "ai_output": "The men's polo shirt is $30, on sale from its regular $38 price.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu đồng phục cotton được làm từ chất liệu gì? Có phải là cotton không?",
+    "ai_output": "Có, đồng phục cotton được làm từ chất liệu cotton. Cotton là loại vải tự nhiên được tạo ra từ tinh bột cây cối, và thường được sử dụng để làm đồng phục, váy, và các loại trang phục khác.",
     "expected_keywords": [
-      "polo shirt",
-      "$30",
-      "on sale"
+      "cotton",
+      "đồng phục"
     ],
-    "forbidden_keywords": [
-      "$20",
-      "$38 sale price"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC072",
-    "question": "What sizes are available for the polo?",
-    "ai_output": "The polo shirt is available in sizes S through XXL.",
+    "difficulty": "cơ bản",
+    "question": "Vải cotton của đồng phục cotton có bền không?",
+    "ai_output": "Vải cotton thường được biết đến với tính chất bền. Cotton là loại vải tự nhiên có độ bền cao và thường được sử dụng để làm đồng phục, váy, và các loại trang phục khác. Vải cotton có thể giữ được màu sắc và độ bền tốt sau nhiều lần giặt và sử dụng.",
     "expected_keywords": [
-      "polo shirt",
-      "S",
-      "XXL"
+      "cotton",
+      "bền",
+      "đồng phục"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC073",
-    "question": "Which colors does the polo shirt come in?",
-    "ai_output": "The polo comes in navy, white, burgundy, and light blue.",
+    "difficulty": "cơ bản",
+    "question": "Mẫu đồng phục cotton có hợp để đi làm không?",
+    "ai_output": "Đồng phục cotton không phải là lựa chọn tốt nhất để đi làm. Đồng phục cotton thường được thiết kế để mang lại sự thoải mái và tinh tế, nhưng có thể không phù hợp với môi trường làm việc chuyên nghiệp. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự tinh tế, có thể là lựa chọn hợp lý.",
     "expected_keywords": [
-      "polo",
-      "navy",
-      "white",
-      "burgundy"
+      "cotton",
+      "đồng phục",
+      "đi làm công sở"
     ],
-    "forbidden_keywords": [
-      "yellow only"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC074",
-    "question": "What is the polo shirt made of?",
-    "ai_output": "This polo shirt is made from breathable pique cotton.",
+    "difficulty": "cơ bản",
+    "question": "Đồng phục cotton mặc vào mùa hè có phù hợp không?",
+    "ai_output": "Đồng phục cotton có thể không phải là lựa chọn tốt nhất cho mùa hè. Đồng phục cotton thường được thiết kế để mang lại sự thoải mái và tinh tế, nhưng cũng có thể bị xem là quá trang trọng hoặc không phù hợp với thời tiết nóng và ẩm ướt của mùa hè.",
     "expected_keywords": [
-      "pique cotton",
-      "breathable"
+      "cotton",
+      "đồng phục",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "silk"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC075",
-    "question": "How should I wash the polo shirt?",
-    "ai_output": "Machine wash the polo shirt cold and reshape it before air drying.",
+    "difficulty": "cơ bản",
+    "question": "Mình định mua đồng phục cotton để đi làm vào mùa hè; sản phẩm này có đúng loại trang phục mình cần không?",
+    "ai_output": "Đồng phục cotton không phải là lựa chọn tốt nhất để đi làm vào mùa hè. Tuy nhiên, nếu bạn muốn duy trì phong cách và sự tinh tế, có thể là lựa chọn hợp lý. Bạn có thể cân nhắc chọn loại đồng phục khác, như đồng phục linen hoặc đồng phục cotton có thiết kế nhẹ hơn, để phù hợp với mùa hè.",
     "expected_keywords": [
-      "machine wash",
-      "cold",
-      "air drying"
+      "cotton",
+      "đồng phục",
+      "đi làm công sở",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "bleach"
-    ]
+    "forbidden_keywords": []
   },
   {
     "id": "TC076",
-    "question": "Is the polo discounted?",
-    "ai_output": "The polo shirt is 15% off as part of our men's clothing sale.",
+    "difficulty": "nâng cao",
+    "question": "Mình cần áo thun cotton mặc mùa hè cho thoáng mát, không muốn chất liệu polyester.",
+    "ai_output": "Áo thun cotton là lựa chọn tuyệt vời để mặc mùa hè cho thoáng mát. Áo thun cotton là loại vải tự nhiên nhẹ, thấm nước nhanh và thoáng mát, giúp giữ cho bạn thoải mái và mát mẻ trong thời gian dài. Ngoài ra, chất liệu cotton không gây kích ứng da như một số chất liệu tổng hợp khác.",
     "expected_keywords": [
-      "polo shirt",
-      "15% off",
-      "men's clothing sale"
+      "cotton",
+      "thoáng mát",
+      "áo thun",
+      "mùa hè"
     ],
     "forbidden_keywords": [
-      "full price"
-    ]
+      "chất liệu polyester được xác nhận"
+    ],
+    "note": "Phải giữ phủ định: polyester bị loại trừ."
   },
   {
     "id": "TC077",
-    "question": "Does the polo shirt have a regular fit?",
-    "ai_output": "Yes, it has a regular fit with a classic collar and a two-button placket.",
+    "difficulty": "nâng cao",
+    "question": "Tìm giúp mình quần legging co giãn để tập gym, ưu tiên loại mau khô và đừng gây ngứa.",
+    "ai_output": "Để tìm kiếm quần legging co giãn để tập gym, ưu tiên loại mau khô và không gây ngứa, bạn có thể tham khảo các loại quần legging sau:Quần legging spandex: Đây là loại quần legging có độ co giãn cao, giúp bạn cảm thấy thoải mái và thoải mái khi tập luyện. Spandex là loại chất liệu tổng hợp có độ co giãn cao, giúp quần legging của bạn giữ được hình dạng và không bị dính khi tập luyện. Ngoài ra, spandex có tính chất mau khô và không gây ngứa.Quần legging lycra: Lycra là loại chất liệu tổng hợp có độ co giãn cao, giúp bạn cảm thấy thoải mái và thoải mái khi tập luyện. Lycra có tính chất mau khô và không gây ngứa, giúp bạn cảm thấy thoải mái và thoải mái khi tập luyện. Ngoài ra, lycra có độ bền cao, giúp quần legging của bạn kéo dài lâu hơn.Quần legging cotton: Cotton là loại vải tự nhiên nhẹ, thấm nước nhanh và thoáng mát, giúp giữ cho bạn thoải mái và mát mẻ trong thời gian dài. Cotton có tính chất mau khô và không gây ngứa, giúp bạn cảm thấy thoải mái và thoải mái khi tập luyện. Ngoài ra, cotton có độ bền cao, giúp quần legging của bạn kéo dài lâu hơn.",
     "expected_keywords": [
-      "regular fit",
-      "classic collar",
-      "two-button placket"
+      "co giãn",
+      "nhanh khô",
+      "đồ thể thao",
+      "tập thể thao"
     ],
     "forbidden_keywords": [
-      "slim fit only"
-    ]
+      "sản phẩm chắc chắn gây ngứa"
+    ],
+    "note": "Nhiều đặc tính; ngứa nằm trong phủ định."
   },
   {
     "id": "TC078",
-    "question": "Can I return the polo shirt?",
-    "ai_output": "Unworn polo shirts with original tags can be returned within 30 days.",
+    "difficulty": "nâng cao",
+    "question": "Áo sơ mi linen có nhẹ và thoáng khí không, hay mặc vẫn bị bí?",
+    "ai_output": "Áo sơ mi linen có nhẹ và thoáng khí, giúp giữ cho bạn thoải mái và mát mẻ trong thời gian dài. Tuy nhiên, nếu bạn mặc áo sơ mi linen mà vẫn cảm thấy nóng và bí, có thể là do thiết kế áo sơ mi hay chất lượng vải không phù hợp. Bạn có thể cân nhắc chọn loại áo sơ mi khác, như áo sơ mi cotton hoặc áo sơ mi polyester, để giữ cho bạn thoải mái và mát mẻ.",
     "expected_keywords": [
-      "unworn",
-      "original tags",
-      "30 days"
+      "vải lanh",
+      "nhẹ",
+      "thoáng mát",
+      "áo sơ mi"
     ],
     "forbidden_keywords": [
-      "no returns"
-    ]
+      "sản phẩm chắc chắn giữ ấm"
+    ],
+    "note": "Nhận diện hai đặc tính hỏi và không suy diễn bí thành một nhãn trái nghĩa."
   },
   {
     "id": "TC079",
-    "question": "How quickly can the polo ship?",
-    "ai_output": "The polo ships by standard delivery and arrives in about 3 to 5 business days.",
+    "difficulty": "nâng cao",
+    "question": "So sánh áo khoác len với áo khoác nylon: loại nào giữ ấm, loại nào kháng nước tốt hơn?",
+    "ai_output": "Áo khoác len giữ ấm tốt hơn, kháng nước kém hơn. Áo khoác len có khả năng giữ ấm tốt hơn do tính chất cách nhiệt của len, đồng thời kháng nước kém hơn do len dễ bị ướt và nặng hơn. Áo khoác nylon có tính cách nhiệt thấp hơn nhưng dễ dàng lau chùi và khô nhanh hơn.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "len",
+      "nylon",
+      "giữ ấm",
+      "kháng nước",
+      "áo khoác"
     ],
-    "forbidden_keywords": [
-      "overnight guaranteed"
-    ]
+    "forbidden_keywords": [],
+    "note": "Có hai chất liệu cùng loại áo và hai đặc tính."
   },
   {
     "id": "TC080",
-    "question": "Is the navy polo in stock?",
-    "ai_output": "The navy polo is available to order; check the size menu for current stock.",
+    "difficulty": "nâng cao",
+    "question": "Mình không cần áo voan xuyên thấu; có mẫu áo sơ mi cotton mềm, ít nhăn để đi làm không?",
+    "ai_output": "Được, áo khoác len thường không cần xuyên thấu vì len có tính cách nhiệt tốt, giúp giữ ấm tốt. Áo sơ mi len cotton mềm, ít nhăn là một lựa chọn tốt cho những người muốn có áo khoác giữ ấm mà không cần quá thô ráp, giúp bạn thoải mái và hiệu quả trong công việc.",
     "expected_keywords": [
-      "navy polo",
-      "available to order",
-      "size"
+      "cotton",
+      "mềm mại",
+      "ít nhăn",
+      "áo sơ mi",
+      "đi làm công sở"
     ],
     "forbidden_keywords": [
-      "discontinued"
-    ]
+      "sản phẩm chắc chắn xuyên thấu",
+      "chất liệu voan được xác nhận"
+    ],
+    "note": "Không gán voan/xuyên thấu vào sản phẩm được yêu cầu."
   },
   {
     "id": "TC081",
-    "question": "What is the sale price of the cardigan?",
-    "ai_output": "The knit cardigan is $42, reduced from $52 for a limited time.",
+    "difficulty": "nâng cao",
+    "question": "Áo phông cô tông này mặc có mát, thấm mồ hôi tốt khi trời nóng không?",
+    "ai_output": "Áo phông cotton thường được thiết kế để giữ mát và thấm hút mồ hôi tốt, giúp bạn cảm thấy thoải mái và mát mẻ khi mặc. Chất liệu cotton cũng giúp giữ cho cơ thể tránh được nhiệt độ cao, giúp bạn cảm thấy thoải mái và tự tin khi mặc.",
     "expected_keywords": [
-      "knit cardigan",
-      "$42",
-      "reduced"
+      "cotton",
+      "thoáng mát",
+      "thấm hút mồ hôi",
+      "áo thun",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "$22",
-      "$52 sale price"
-    ]
+    "forbidden_keywords": [],
+    "note": "Dùng alias cô tông và cách diễn đạt đời thường."
   },
   {
     "id": "TC082",
-    "question": "What sizes does this cardigan come in?",
-    "ai_output": "The cardigan is available in S, M, L, and XL.",
+    "difficulty": "nâng cao",
+    "question": "Quần jeans denim này có bền không? Mình mặc hằng ngày, không phải đồ tập.",
+    "ai_output": "Quần jeans denim có thể bền nếu được lựa chọn đúng và chăm sóc đúng cách. Quần jeans denim được làm từ chất liệu denim dày dặn, có khả năng chịu được nhiều vết bẩn và độ giãn nở. Tuy nhiên, nếu mặc hằng ngày và không được chăm sóc đúng cách, quần jeans denim có thể bị hao mòn nhanh chóng.",
     "expected_keywords": [
-      "cardigan",
-      "S",
-      "XL"
+      "denim",
+      "bền",
+      "quần",
+      "mặc hằng ngày"
     ],
     "forbidden_keywords": [
-      "one size only"
-    ]
+      "loại sản phẩm được xác nhận là đồ thể thao",
+      "chắc chắn phù hợp để tập thể thao"
+    ],
+    "note": "Không nhầm mục đích mặc thường ngày với thể thao."
   },
   {
     "id": "TC083",
-    "question": "What colors are available for the cardigan?",
-    "ai_output": "Choose the cardigan in oatmeal, charcoal, or dusty rose.",
+    "difficulty": "nâng cao",
+    "question": "Đầm tơ tằm dự đám cưới mùa xuân có mềm và nhẹ không?",
+    "ai_output": "Đầm tơ tằm là một lựa chọn tuyệt vời cho đám cưới mùa xuân. Chất liệu tơ tằm có tính mềm mại và nhẹ, giúp tạo cảm giác thoải mái cho người mặc. Ngoài ra, tơ tằm cũng có khả năng giữ hình dạng tốt, giúp bạn trông đẹp và tự tin khi mặc.",
     "expected_keywords": [
-      "cardigan",
-      "oatmeal",
-      "charcoal",
-      "dusty rose"
+      "lụa",
+      "mềm mại",
+      "nhẹ",
+      "đầm",
+      "dự tiệc",
+      "mùa xuân"
     ],
-    "forbidden_keywords": [
-      "neon green"
-    ]
+    "forbidden_keywords": [],
+    "note": "Nhận diện alias tơ tằm, dịp trang trọng và mùa."
   },
   {
     "id": "TC084",
-    "question": "What is the cardigan made of?",
-    "ai_output": "The cardigan uses a soft acrylic and cotton knit blend.",
+    "difficulty": "nâng cao",
+    "question": "Áo khoác ni lông có kháng nước để đi phượt mùa mưa không, hay chỉ chắn gió?",
+    "ai_output": "Áo khoác ni lông có thể chỉ chắn gió, không có khả năng kháng nước. Chúng chỉ giúp bảo vệ bạn khỏi gió và giữ ấm, nhưng không đủ tốt để chống lại mưa. Nếu đi phượt mùa mưa, bạn nên chọn áo khoác có khả năng kháng nước như áo khoác nylon hoặc vải chống nước.",
     "expected_keywords": [
-      "acrylic",
-      "cotton",
-      "knit blend"
+      "nylon",
+      "kháng nước",
+      "áo khoác",
+      "hoạt động ngoài trời",
+      "mùa mưa"
     ],
-    "forbidden_keywords": [
-      "100% leather"
-    ]
+    "forbidden_keywords": [],
+    "note": "Dùng alias ni lông và đi phượt."
   },
   {
     "id": "TC085",
-    "question": "How do I wash the cardigan?",
-    "ai_output": "Hand wash the cardigan in cool water and dry it flat to help keep its shape.",
+    "difficulty": "nâng cao",
+    "question": "Bộ đồ thể thao polyester này mau khô nhưng có co giãn không?",
+    "ai_output": "Bộ đồ thể thao polyester thường có tính co giãn tốt, giúp bạn di chuyển thoải mái và dễ dàng. Tuy nhiên, polyester cũng có khả năng khô nhanh, giúp bạn dễ dàng lau chùi và sử dụng sau khi sử dụng.",
     "expected_keywords": [
-      "hand wash",
-      "cool water",
-      "dry it flat"
+      "polyester",
+      "nhanh khô",
+      "co giãn",
+      "đồ thể thao"
     ],
-    "forbidden_keywords": [
-      "tumble dry high"
-    ]
+    "forbidden_keywords": [],
+    "note": "Có hai đặc tính trong một câu."
   },
   {
     "id": "TC086",
-    "question": "Is the cardigan on sale today?",
-    "ai_output": "Save 20% on the knit cardigan through the end of the week.",
+    "difficulty": "nâng cao",
+    "question": "Váy rời satin có mềm và ít nhăn để mặc đi tiệc không?",
+    "ai_output": "Váy rời satin thường có độ mềm và ít nhăn cao, giúp tạo cảm giác thoải mái và tự tin cho người mặc. Chất liệu satin cũng giúp tạo vẻ sang trọng và tinh tế, phù hợp cho các dịp tiệc và sự kiện đặc biệt.",
     "expected_keywords": [
-      "save 20%",
-      "knit cardigan",
-      "end of the week"
+      "satin",
+      "mềm mại",
+      "ít nhăn",
+      "chân váy rời",
+      "dự tiệc"
     ],
     "forbidden_keywords": [
-      "no discount"
-    ]
+      "loại sản phẩm được xác nhận là đầm"
+    ],
+    "note": "Phân biệt váy rời với váy liền/đầm."
   },
   {
     "id": "TC087",
-    "question": "What fit does this cardigan have?",
-    "ai_output": "The cardigan has a relaxed fit with a button front and ribbed cuffs.",
+    "difficulty": "nâng cao",
+    "question": "Mẫu váy nhung này giữ ấm cho mùa đông chứ không phải váy voan mỏng đúng không?",
+    "ai_output": "Váy nhung được làm từ chất liệu nhung tự nhiên, giúp giữ ấm tốt và có thể mặc cho mùa đông. Nhung có khả năng cách nhiệt tốt, giúp giữ ấm cơ thể và tạo cảm giác thoải mái cho người mặc. Váy nhung thường dày và thô hơn, không phải là váy voan mỏng như các loại váy khác.",
     "expected_keywords": [
-      "relaxed fit",
-      "button front",
-      "ribbed cuffs"
+      "nhung",
+      "giữ ấm",
+      "đầm",
+      "mùa đông"
     ],
     "forbidden_keywords": [
-      "cropped fit only"
-    ]
+      "chất liệu voan được xác nhận",
+      "sản phẩm chắc chắn nhẹ"
+    ],
+    "note": "Đối lập nhung và voan; không gán thuộc tính phủ định."
   },
   {
     "id": "TC088",
-    "question": "Can the cardigan be returned?",
-    "ai_output": "Return the unworn cardigan with tags within 30 days of delivery.",
+    "difficulty": "nâng cao",
+    "question": "Tôi cần áo dài lụa mềm mại, không xuyên thấu, để mặc trong lễ cưới.",
+    "ai_output": "Áo dài lụa là lựa chọn tuyệt vời cho lễ cưới. Chất liệu lụa mềm mại và mỏng, giúp tạo cảm giác thoải mái và tinh tế. Áo dài lụa thường không xuyên thấu, giúp bảo vệ người mặc trước ánh nắng và gió, đồng thời tạo vẻ sang trọng và tinh tế cho lễ cưới.",
     "expected_keywords": [
-      "unworn",
-      "tags",
-      "30 days"
+      "lụa",
+      "mềm mại",
+      "áo dài",
+      "dự tiệc"
     ],
     "forbidden_keywords": [
-      "final sale"
-    ]
+      "sản phẩm chắc chắn xuyên thấu"
+    ],
+    "note": "Áo dài là loại trang phục riêng; giữ phủ định xuyên thấu."
   },
   {
     "id": "TC089",
-    "question": "What delivery timeframe applies to the cardigan?",
-    "ai_output": "The cardigan ships with standard delivery in approximately 3 to 5 business days.",
+    "difficulty": "nâng cao",
+    "question": "Áo blazer len có hợp đi làm văn phòng vào mùa đông không?",
+    "ai_output": "Áo blazer len có thể là một lựa chọn tốt cho mùa đông, nhưng nó có thể không quá phù hợp cho văn phòng. Áo blazer len thường dày và ấm hơn, có thể tạo cảm giác không phù hợp cho môi trường làm việc chuyên nghiệp. Tuy nhiên, nếu bạn muốn thể hiện phong cách thời trang và vẫn muốn giữ ấm, bạn có thể kết hợp áo blazer len với quần tây hoặc quần jeans dày để tạo một vẻ ngoài phù hợp.",
     "expected_keywords": [
-      "standard delivery",
-      "3 to 5 business days"
+      "len",
+      "blazer",
+      "đi làm công sở",
+      "mùa đông"
     ],
     "forbidden_keywords": [
-      "same day guaranteed"
-    ]
+      "loại sản phẩm được xác nhận là áo khoác"
+    ],
+    "note": "Không gộp blazer thành áo khoác chung."
   },
   {
     "id": "TC090",
-    "question": "Is the oatmeal cardigan available?",
-    "ai_output": "The oatmeal cardigan is listed online; check your selected size for live availability.",
+    "difficulty": "nâng cao",
+    "question": "Mình tìm quần short cotton cho mùa nóng, cần thấm hút mồ hôi nhưng không muốn vải dày.",
+    "ai_output": "Quần short cotton là lựa chọn tuyệt vời cho mùa nóng. Chất liệu cotton nhẹ và thấm hút mồ hôi tốt, giúp giữ cho cơ thể mát mẻ và thoải mái. Quần short cotton thường có độ mỏng nhẹ, giúp tạo cảm giác thoải mái và dễ chịu cho người mặc.",
     "expected_keywords": [
-      "oatmeal cardigan",
-      "selected size",
-      "availability"
+      "cotton",
+      "thấm hút mồ hôi",
+      "quần short",
+      "mùa hè"
     ],
     "forbidden_keywords": [
-      "sold out everywhere"
-    ]
+      "sản phẩm chắc chắn dày dặn"
+    ],
+    "note": "Nhiều ràng buộc và một đặc tính bị phủ định."
   },
   {
     "id": "TC091",
-    "question": "How much is the raincoat?",
-    "ai_output": "The lightweight raincoat is $58, down from $72 during the sale.",
+    "difficulty": "nâng cao",
+    "question": "Áo sơ mi này dùng vải đũi lanh, có nhẹ và dễ nhăn không?",
+    "ai_output": "Áo sơ mi đũi lanh thường có tính nhẹ và dễ nhăn cao do chất liệu đũi lanh nhẹ và mỏng. Tuy nhiên, đũi lanh cũng có tính cách nhiệt thấp, giúp giữ ấm cơ thể hạn chế. Áo sơ mi đũi lanh thường được thiết kế để giữ ấm trong mùa đông, nhưng không quá phù hợp cho mùa hè.",
     "expected_keywords": [
-      "lightweight raincoat",
-      "$58",
-      "sale"
+      "vải lanh",
+      "nhẹ",
+      "áo sơ mi"
     ],
-    "forbidden_keywords": [
-      "$38",
-      "$72 sale price"
-    ]
+    "forbidden_keywords": [],
+    "note": "Alias đũi lanh; dễ nhăn không đồng nghĩa với nhãn ít nhăn."
   },
   {
     "id": "TC092",
-    "question": "What sizes are available in the raincoat?",
-    "ai_output": "The raincoat comes in sizes XS through XL.",
+    "difficulty": "nâng cao",
+    "question": "Áo khoác poly có mau khô không? Mình cần mặc khi đi ngoài trời mùa mưa.",
+    "ai_output": "Áo khoác poly thường có tính khô nhanh, giúp bạn dễ dàng lau chùi và sử dụng sau khi sử dụng. Chất liệu polyester cũng có tính chống nước và chống mưa tốt, giúp bảo vệ bạn khỏi mưa và gió ngoài trời. Tuy nhiên, áo khoác poly có thể không quá ấm và thoải mái như các loại áo khoác khác.",
     "expected_keywords": [
-      "raincoat",
-      "XS",
-      "XL"
+      "polyester",
+      "nhanh khô",
+      "áo khoác",
+      "hoạt động ngoài trời",
+      "mùa mưa"
     ],
-    "forbidden_keywords": [
-      "one size only"
-    ]
+    "forbidden_keywords": [],
+    "note": "Alias vải poly, mục đích và mùa mưa."
   },
   {
     "id": "TC093",
-    "question": "What colors can I choose for the raincoat?",
-    "ai_output": "The raincoat is available in mustard, navy, and olive.",
+    "difficulty": "nâng cao",
+    "question": "Quần tập elastane có co dãn tốt không, có phù hợp chạy bộ không?",
+    "ai_output": "Quần tập elastane thường có tính co giãn tốt, giúp bạn di chuyển thoải mái và dễ dàng khi tập luyện. Chất liệu elastane cũng có tính chống mài mòn cao, giúp kéo dài tuổi thọ của quần tập. Quần tập elastane là một lựa chọn tuyệt vời cho chạy bộ và các hoạt động thể thao khác, giúp bạn cảm thấy thoải mái và tự tin khi tập luyện.",
     "expected_keywords": [
-      "raincoat",
-      "mustard",
-      "navy",
-      "olive"
+      "spandex",
+      "co giãn",
+      "đồ thể thao",
+      "tập thể thao"
     ],
-    "forbidden_keywords": [
-      "pink only"
-    ]
+    "forbidden_keywords": [],
+    "note": "Alias elastane và chạy bộ."
   },
   {
     "id": "TC094",
-    "question": "What material is the raincoat?",
-    "ai_output": "The shell is made from water-resistant recycled polyester.",
+    "difficulty": "nâng cao",
+    "question": "Áo voan mỏng nhẹ này có bị nhìn xuyên qua không? Mình mặc đi tiệc.",
+    "ai_output": "Áo voan mỏng nhẹ thường có tính xuyên thấu cao, giúp nhìn thấy bên dưới áo. Nếu bạn muốn mặc đi tiệc, bạn nên chọn áo voan mỏng nhẹ có tính xuyên thấu thấp hoặc có lớp áo bên dưới để che khuất. Điều này sẽ giúp bạn cảm thấy thoải mái và tự tin khi mặc.",
     "expected_keywords": [
-      "water-resistant",
-      "recycled polyester"
+      "voan",
+      "nhẹ",
+      "xuyên thấu",
+      "áo sơ mi",
+      "dự tiệc"
     ],
-    "forbidden_keywords": [
-      "waterproof guarantee"
-    ]
+    "forbidden_keywords": [],
+    "note": "Một đặc tính được hỏi trực tiếp, không được bỏ sót vì câu hỏi có dạng nghi vấn."
   },
   {
     "id": "TC095",
-    "question": "How do I clean the raincoat?",
-    "ai_output": "Wipe the raincoat clean with a damp cloth and follow the care label for washing.",
+    "difficulty": "nâng cao",
+    "question": "Quần âu polyester ít nhăn có thích hợp mặc công sở không?",
+    "ai_output": "Quần âu polyester ít nhăn có thể là một lựa chọn tốt cho công sở nếu bạn muốn mặc quần thể thao nhưng vẫn muốn giữ được sự chuyên nghiệp. Tuy nhiên, quần âu polyester thường có tính co giãn thấp, có thể không thoải mái khi ngồi hoặc di chuyển. Bạn nên chọn quần âu polyester có tính co giãn tốt để đảm bảo sự thoải mái và tự tin khi mặc.",
     "expected_keywords": [
-      "damp cloth",
-      "care label"
+      "polyester",
+      "ít nhăn",
+      "quần tây",
+      "đi làm công sở"
     ],
-    "forbidden_keywords": [
-      "machine dry high"
-    ]
+    "forbidden_keywords": [],
+    "note": "Nhận diện alias quần âu và từ ít nhăn."
   },
   {
     "id": "TC096",
-    "question": "Is there a raincoat discount?",
-    "ai_output": "The raincoat is 20% off in our outerwear sale through Sunday.",
+    "difficulty": "nâng cao",
+    "question": "Mẫu này có chất liệu cotton hay linen vậy? Mình chỉ nhớ là áo kiểu mặc mùa hè.",
+    "ai_output": "Nếu áo kiểu mặc mùa hè, tôi nghĩ bạn có thể chọn áo làm từ chất liệu cotton hoặc lụa, vì chúng thường được thiết kế để giữ mát và thoải mái trong mùa hè. Linen cũng là một lựa chọn tốt, nhưng nó thường được sử dụng trong mùa hè ấm hơn.",
     "expected_keywords": [
-      "raincoat",
-      "20% off",
-      "outerwear sale",
-      "Sunday"
+      "cotton",
+      "vải lanh",
+      "áo sơ mi",
+      "mùa hè"
     ],
-    "forbidden_keywords": [
-      "no sale"
-    ]
+    "forbidden_keywords": [],
+    "note": "Câu hỏi đưa ra hai chất liệu chưa xác định; không tự chọn một chất liệu duy nhất."
   },
   {
     "id": "TC097",
-    "question": "What fit is the raincoat?",
-    "ai_output": "It has a relaxed fit designed to leave room for a light sweater underneath.",
+    "difficulty": "nâng cao",
+    "question": "Đồ tập của mình cần co giãn, mau khô, nhẹ và không gây ngứa khi chạy bộ ngoài trời.",
+    "ai_output": "Dựa trên yêu cầu của bạn, tôi nghĩ bạn nên chọn đồ tập làm từ chất liệu Polyester hoặc Nylon. Chúng có tính co giãn tốt, khô nhanh, nhẹ và ít gây ngứa. Ngoài ra, chúng cũng có khả năng chống nước tốt, giúp bạn cảm thấy thoải mái và tự tin khi chạy bộ ngoài trời.",
     "expected_keywords": [
-      "relaxed fit",
-      "light sweater"
+      "co giãn",
+      "nhanh khô",
+      "nhẹ",
+      "đồ thể thao",
+      "tập thể thao",
+      "hoạt động ngoài trời"
     ],
     "forbidden_keywords": [
-      "tight fit"
-    ]
+      "sản phẩm chắc chắn gây ngứa"
+    ],
+    "note": "Nhiều thuộc tính, hai bối cảnh và một phủ định."
   },
   {
     "id": "TC098",
-    "question": "Can I return the raincoat?",
-    "ai_output": "You can return an unworn raincoat with its tags within 30 days.",
+    "difficulty": "nâng cao",
+    "question": "Vải satin có mềm không? Mình đang hỏi chất liệu, chưa nói đến kiểu váy hay áo.",
+    "ai_output": "Vải satin thường được biết đến là mềm và mịn, có tính cách nhiệt tốt và không quá nặng. Chất liệu satin cũng giúp tạo cảm giác thoải mái và tinh tế cho người mặc.",
     "expected_keywords": [
-      "unworn",
-      "tags",
-      "30 days"
+      "satin",
+      "mềm mại"
     ],
     "forbidden_keywords": [
-      "final sale"
-    ]
+      "loại sản phẩm được xác nhận là đầm",
+      "loại sản phẩm được xác nhận là áo sơ mi"
+    ],
+    "note": "Không suy ra loại trang phục khi khách chưa nêu."
   },
   {
     "id": "TC099",
-    "question": "When will my raincoat arrive?",
-    "ai_output": "Standard shipping takes about 3 to 5 business days for the raincoat.",
+    "difficulty": "nâng cao",
+    "question": "Áo len này mặc mùa hè có mát không, hay chỉ phù hợp mùa đông vì giữ ấm?",
+    "ai_output": "Áo len thường được thiết kế để giữ ấm mùa đông, chứ không phải để chống nhiệt mùa hè. Chất liệu len có tính cách nhiệt cao, giúp giữ ấm cơ thể và tạo cảm giác thoải mái trong mùa đông. Tuy nhiên, áo len mùa hè có thể không đủ mát và thoải mái cho mùa hè nóng ẩm.",
     "expected_keywords": [
-      "standard shipping",
-      "3 to 5 business days"
+      "len",
+      "áo",
+      "mùa hè",
+      "mùa đông",
+      "thoáng mát",
+      "giữ ấm"
     ],
-    "forbidden_keywords": [
-      "one day guaranteed"
-    ]
+    "forbidden_keywords": [],
+    "note": "Câu hỏi so sánh mùa và đặc tính; giữ cả hai vế được hỏi."
   },
   {
     "id": "TC100",
-    "question": "Is the olive raincoat available?",
-    "ai_output": "The olive raincoat is listed online; select a size to see current availability.",
+    "difficulty": "nâng cao",
+    "question": "Mình muốn mua đồng phục bằng vải bông, bền, mặc đi làm cả ngày; không chọn len vì dễ ngứa.",
+    "ai_output": "Vải bông là một lựa chọn tuyệt vời cho đồng phục làm việc, vì chúng có tính bền và dễ dàng lau chùi. Đồng phục bằng vải bông cũng giúp bạn cảm thấy thoải mái và tự tin khi mặc. Ngoài ra, vải bông thường không có tính ngứa, giúp bạn tránh được vấn đề về da. Đây là một lựa chọn tuyệt vời cho đồng phục làm việc.",
     "expected_keywords": [
-      "olive raincoat",
-      "select a size",
-      "availability"
+      "cotton",
+      "bền",
+      "đồng phục",
+      "đi làm công sở"
     ],
     "forbidden_keywords": [
-      "discontinued"
-    ]
+      "chất liệu len được xác nhận",
+      "sản phẩm chắc chắn gây ngứa"
+    ],
+    "note": "Alias vải bông; loại trừ len và ngứa."
   }
 ]

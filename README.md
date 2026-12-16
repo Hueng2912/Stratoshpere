@@ -35,9 +35,14 @@ Python instead (this also keeps the install project-local):
 .\.venv\Scripts\python.exe -m pytest -v -s
 ```
 
-The suite reads its 100 clothing-sale scenarios from `test_cases.json` and checks
-that each output contains every required keyword and none of its forbidden keywords.
-The additional checks cover missing keywords and empty or non-text outputs.
+The suite reads 100 Vietnamese clothing-product questions from `test_cases.json`.
+Each case has a Vietnamese customer question, expected phrases, and forbidden phrases.
+Twenty-five cases are marked advanced and include negation, multiple conditions,
+aliases, comparisons, and ambiguous wording.
+
+Paste the AI's response into that case's `ai_output` field before running pytest.
+Cases with a blank `ai_output` are skipped. Pytest checks pasted responses for the
+case's expected and forbidden phrases; it does not call the AI or start its model server.
 
 ## Run on Linux or WSL
 

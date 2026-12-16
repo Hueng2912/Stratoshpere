@@ -8,7 +8,7 @@ TEST_CASES_FILE = Path(__file__).parent / "test_cases.json"
 
 
 def load_test_cases():
-    """Load and validate the clothing sale scenarios."""
+    """Load and validate the Vietnamese clothing answer scenarios."""
     with TEST_CASES_FILE.open(encoding="utf-8") as file:
         cases = json.load(file)
 
@@ -27,7 +27,7 @@ def load_test_cases():
 
 
 def evaluate_output(ai_output, expected_keywords, forbidden_keywords=None):
-    """Return Correct only when all required terms appear and no forbidden term does."""
+    """Check required and forbidden phrases in an AI response."""
     if not isinstance(ai_output, str) or not ai_output.strip():
         return "Wrong"
 
@@ -39,7 +39,6 @@ def evaluate_output(ai_output, expected_keywords, forbidden_keywords=None):
         return "Wrong"
     if any(not isinstance(term, str) or not term.strip() for term in forbidden_keywords):
         return "Wrong"
-
     if not all(term.casefold() in output for term in expected_keywords):
         return "Wrong"
     if any(term.casefold() in output for term in forbidden_keywords):
@@ -49,6 +48,9 @@ def evaluate_output(ai_output, expected_keywords, forbidden_keywords=None):
 
 @pytest.mark.parametrize("case", load_test_cases(), ids=lambda case: case["id"])
 def test_ai_output(case):
+    if not isinstance(case["ai_output"], str) or not case["ai_output"].strip():
+        pytest.skip("Paste this case's AI response into ai_output to run the check")
+
     result = evaluate_output(
         case["ai_output"],
         case["expected_keywords"],
